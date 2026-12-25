@@ -52,8 +52,6 @@
 │   └── test_hydro_engine.py           # 6项核心物理守恒与精度门槛 pytest 自动化单元测试
 ├── docs/
 │   ├── ablation_study_and_verification.md  # v1 -> v6 -> v7 真实误差排查与消融实验技术报告
-│   └── interview_defense_handbook.md       # 水利技术面高频深挖 10 问自查手册
-└── data/ & model/ & web/ & 魔搭创空间_上传文件夹/
 ```
 
 ---
@@ -79,4 +77,4 @@ python build_site.py
 python server.py --port 8088
 ```
 
-详细误差消融对比见 [docs/ablation_study_and_verification.md](docs/ablation_study_and_verification.md)，面试专业问答见 [docs/interview_defense_handbook.md](docs/interview_defense_handbook.md)。
+详细误差消融对比见 [docs/ablation_study_and_verification.md](docs/ablation_study_and_verification.md).
