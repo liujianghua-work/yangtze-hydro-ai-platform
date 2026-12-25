@@ -1,0 +1,137 @@
+{
+  "training_series": "2003–2025 连续 23 年实测大通年径流 + NOAA CPC ONI (1950–2026) 实时海温耦合",
+  "latest_official_year": 2025,
+  "current_year": 2026,
+  "mean_w_100m_m3": 8619.0,
+  "std_w_100m_m3": 1256.6,
+  "cv_pct": 14.58,
+  "ar1_phi": -0.0742,
+  "noaa_oni_coupling": {
+    "source": "NOAA CPC Oceanic Nino Index (oni.ascii.txt, 1950-2026)",
+    "pearson_r_2003_2025": 0.578,
+    "intercept_w_100m_m3": 8584.2,
+    "slope_w_per_degC": 679.4,
+    "slope_pct_per_degC": 7.88,
+    "latest_season": "SON 2026",
+    "latest_oni_c": 2.73,
+    "implied_2027_shift_pct": 16.0
+  },
+  "harmonic": {
+    "period_yr": 5.6,
+    "amp_cos": 643.14,
+    "amp_sin": -25.45
+  },
+  "optimal_weights": {
+    "ar_weight": 0.0,
+    "harm_weight": 0.0,
+    "noaa_oni_weight": 1.0
+  },
+  "rolling_backtest_2015_2025": {
+    "persistence_baseline": {
+      "rmse_1yr": 1578.8,
+      "mape_1yr": 16.99,
+      "rmse_1to3yr": 1829.2
+    },
+    "climatology_baseline": {
+      "rmse_1yr": 1415.6,
+      "mape_1yr": 14.36,
+      "rmse_1to3yr": 1439.1
+    },
+    "ensemble_v3": {
+      "rmse_1yr": 1135.1,
+      "mape_1yr": 10.58,
+      "rmse_1to3yr": 1322.1,
+      "mape_1to3yr": 13.0
+    },
+    "yearly_1step_records": [
+      {
+        "year": 2015,
+        "obs_w": 9139.2,
+        "pred_w": 8914.6,
+        "err_pct": -2.46,
+        "oni_djf": 0.73
+      },
+      {
+        "year": 2016,
+        "obs_w": 10454.5,
+        "pred_w": 10028.0,
+        "err_pct": -4.08,
+        "oni_djf": 2.5
+      },
+      {
+        "year": 2017,
+        "obs_w": 9378.0,
+        "pred_w": 8471.1,
+        "err_pct": -9.67,
+        "oni_djf": -0.08
+      },
+      {
+        "year": 2018,
+        "obs_w": 8028.5,
+        "pred_w": 8115.6,
+        "err_pct": 1.09,
+        "oni_djf": -0.71
+      },
+      {
+        "year": 2019,
+        "obs_w": 9334.1,
+        "pred_w": 9239.4,
+        "err_pct": -1.01,
+        "oni_djf": 0.99
+      },
+      {
+        "year": 2020,
+        "obs_w": 11182.6,
+        "pred_w": 9061.4,
+        "err_pct": -18.97,
+        "oni_djf": 0.71
+      },
+      {
+        "year": 2021,
+        "obs_w": 9646.0,
+        "pred_w": 7967.9,
+        "err_pct": -17.4,
+        "oni_djf": -0.99
+      },
+      {
+        "year": 2022,
+        "obs_w": 7712.0,
+        "pred_w": 8295.4,
+        "err_pct": 7.56,
+        "oni_djf": -0.76
+      },
+      {
+        "year": 2023,
+        "obs_w": 6720.0,
+        "pred_w": 8390.5,
+        "err_pct": 24.86,
+        "oni_djf": -0.55
+      },
+      {
+        "year": 2024,
+        "obs_w": 9126.0,
+        "pred_w": 9992.3,
+        "err_pct": 9.49,
+        "oni_djf": 1.84
+      },
+      {
+        "year": 2025,
+        "obs_w": 6966.0,
+        "pred_w": 8346.0,
+        "err_pct": 19.81,
+        "oni_djf": -0.46
+      }
+    ]
+  },
+  "sediment_2025_blind_test": {
+    "obs_w_2025": 6966.0,
+    "obs_ws_2025": 0.541,
+    "pred_ws_2025_blind": 0.5072,
+    "err_pct": -6.25
+  },
+  "sediment_equilibrium": {
+    "asymptote_ratio_to_2024": 0.88,
+    "relaxation_rate_per_yr": 0.08,
+    "notes": "乌东德/白鹤滩/溪洛渡/向家坝与三峡全面投运后，中下游河道冲刷与支流补给逐步趋向新平衡态"
+  }
+}

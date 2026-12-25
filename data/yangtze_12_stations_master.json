@@ -1,0 +1,482 @@
+{
+  "basin_name": "长江流域干流国家级核心水文控制网（12站全流域版）",
+  "total_length_km": 6300,
+  "total_basin_area_km2": 1800000,
+  "stations": [
+    {
+      "id": "zhimenda",
+      "name": "直门达",
+      "full_name": "青海直门达水文站",
+      "segment": "江源区（通天河出口）",
+      "province": "青海玉树",
+      "dist_to_estuary_km": 4515,
+      "basin_area_km2": 137704,
+      "mean_q_m3s": 425,
+      "q_min_ref": 55,
+      "q_max_ref": 3600,
+      "is_tidal": false,
+      "datum_name": "1985国家高程基准",
+      "wusong_offset_m": 0.0,
+      "flood_levels": { "defense": 3541.8, "warning": 3542.6, "guarantee": 3543.8 },
+      "eco_min_q_m3s": 90,
+      "manning_n_default": 0.036,
+      "channel_geom": { "z_ref": 3538.4, "b0": 115, "ms": 6.5, "a_ref": 165 },
+      "sediment": {
+        "pre_1984": 0.11, "soil_1985_2002": 0.11, "tgd_2003_2012": 0.11,
+        "jinsha1_2013_2020": 0.115, "jinsha2_2021_2025": 0.115,
+        "pre_tgd_mean_100m_t": 0.11, "post_tgd_2024_100m_t": 0.115, "beta": 1.65, "reservoir_regulated": false
+      },
+      "anchors": [
+        { "label": "冬季枯水", "Q": 65, "Z": 3538.55, "dZ": 0.0 },
+        { "label": "春末退冰", "Q": 180, "Z": 3539.15, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 425, "Z": 3539.95, "dZ": 0.0 },
+        { "label": "常年汛期", "Q": 1200, "Z": 3541.35, "dZ": 0.0 },
+        { "label": "超警洪水", "Q": 2200, "Z": 3542.60, "dZ": 0.0 },
+        { "label": "历史大洪(2005级)", "Q": 3200, "Z": 3543.55, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "冬季封冻枯水", "q": 65, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 425, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "历史大洪峰", "q": 3200, "year": 2005, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "长江源区通天河总控站，高海拔天然产流区，基本无大型水库拦沙调节。"
+    },
+    {
+      "id": "xiangjiaba",
+      "name": "向家坝/屏山",
+      "full_name": "金沙江向家坝（屏山）控制站",
+      "segment": "金沙江下游出口",
+      "province": "四川宜宾/云南水富",
+      "dist_to_estuary_km": 2870,
+      "basin_area_km2": 458592,
+      "mean_q_m3s": 4520,
+      "q_min_ref": 1200,
+      "q_max_ref": 29000,
+      "is_tidal": false,
+      "datum_name": "1985国家高程基准",
+      "wusong_offset_m": 0.0,
+      "flood_levels": { "defense": 272.5, "warning": 274.5, "guarantee": 277.5 },
+      "eco_min_q_m3s": 1200,
+      "manning_n_default": 0.032,
+      "channel_geom": { "z_ref": 265.0, "b0": 260, "ms": 8.0, "a_ref": 1450 },
+      "sediment": {
+        "pre_1984": 2.48, "soil_1985_2002": 2.79, "tgd_2003_2012": 1.30,
+        "jinsha1_2013_2020": 0.15, "jinsha2_2021_2025": 0.0055,
+        "pre_tgd_mean_100m_t": 2.47, "post_tgd_2024_100m_t": 0.0055, "beta": 1.95, "reservoir_regulated": true
+      },
+      "anchors": [
+        { "label": "枯水基流", "Q": 1350, "Z": 265.40, "dZ": 0.0 },
+        { "label": "平枯过渡", "Q": 2600, "Z": 266.85, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 4520, "Z": 268.45, "dZ": 0.0 },
+        { "label": "汛期中洪", "Q": 10500, "Z": 271.70, "dZ": 0.0 },
+        { "label": "警戒工况", "Q": 18500, "Z": 274.55, "dZ": 0.0 },
+        { "label": "历史特大洪峰", "Q": 28000, "Z": 277.20, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "生态基流枯水", "q": 1350, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 4520, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "金沙江大洪峰", "q": 24000, "year": 2020, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "控制金沙江 97% 面积；乌东德-白鹤滩-溪洛渡-向家坝梯级投运后输沙量较建库前减少超 98%。"
+    },
+    {
+      "id": "cuntan",
+      "name": "重庆寸滩",
+      "full_name": "重庆寸滩水文站",
+      "segment": "长江上游川渝干流",
+      "province": "重庆江北",
+      "dist_to_estuary_km": 2465,
+      "basin_area_km2": 866559,
+      "mean_q_m3s": 11300,
+      "q_min_ref": 2800,
+      "q_max_ref": 87500,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.63,
+      "flood_levels": { "defense": 178.0, "warning": 180.5, "guarantee": 183.5 },
+      "eco_min_q_m3s": 3000,
+      "manning_n_default": 0.032,
+      "channel_geom": { "z_ref": 160.0, "b0": 480, "ms": 9.5, "a_ref": 4800 },
+      "sediment": {
+        "pre_1984": 3.46, "soil_1985_2002": 3.02, "tgd_2003_2012": 1.52,
+        "jinsha1_2013_2020": 0.58, "jinsha2_2021_2025": 0.24,
+        "pre_tgd_mean_100m_t": 4.30, "post_tgd_2024_100m_t": 0.24, "beta": 3.20, "reservoir_regulated": true, "baihetan_ramp_2021": true
+      },
+      "anchors": [
+        { "label": "枯水低流", "Q": 3200, "Z": 161.20, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 11300, "Z": 166.90, "dZ": 0.0 },
+        { "label": "常年汛期", "Q": 26000, "Z": 173.40, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 45000, "Z": 180.50, "dZ": 0.0 },
+        { "label": "保证水位工况", "Q": 54500, "Z": 183.50, "dZ": 0.0 },
+        { "label": "1981实测特大洪峰", "Q": 85700, "Z": 191.41, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "枯水期基流", "q": 3500, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 11300, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "1981实测特大洪峰", "q": 85700, "year": 1981, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "三峡入库前核心控制站，官方警戒 180.5 m / 保证 183.5 m；1981年实测最大流量 85,700 m³/s（水位 191.41 m），2020年受三峡高水位回水顶托达 191.62 m。"
+    },
+    {
+      "id": "yichang",
+      "name": "湖北宜昌",
+      "full_name": "湖北宜昌水文站（三峡出库总控）",
+      "segment": "上中游分界（三峡坝下44km）",
+      "province": "湖北宜昌",
+      "dist_to_estuary_km": 1810,
+      "basin_area_km2": 1005501,
+      "mean_q_m3s": 14300,
+      "q_min_ref": 3200,
+      "q_max_ref": 75000,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": { "defense": 51.0, "warning": 53.0, "guarantee": 55.0 },
+      "eco_min_q_m3s": 5000,
+      "manning_n_default": 0.029,
+      "channel_geom": { "z_ref": 38.5, "b0": 720, "ms": 14.0, "a_ref": 6200 },
+      "sediment": {
+        "pre_1984": 4.25, "soil_1985_2002": 3.40, "tgd_2003_2012": 0.39,
+        "jinsha1_2013_2020": 0.24, "jinsha2_2021_2025": 0.055,
+        "pre_tgd_mean_100m_t": 4.92, "post_tgd_2024_100m_t": 0.055, "beta": 4.20, "reservoir_regulated": true, "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 1.20,
+      "anchors": [
+        { "label": "枯水下泄", "Q": 5500, "Z": 40.30, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 14300, "Z": 44.10, "dZ": 0.0 },
+        { "label": "常规汛期", "Q": 32000, "Z": 48.95, "dZ": 0.0 },
+        { "label": "2020三峡控泄", "Q": 49400, "Z": 52.45, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 53500, "Z": 53.10, "dZ": 0.0 },
+        { "label": "1954/1998大洪", "Q": 66800, "Z": 55.45, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "枯水补水控泄", "q": 6000, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 14300, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "2020三峡控泄", "q": 49400, "year": 2020, "tide": "mean", "surge": 0 },
+        { "name": "1954特大洪水", "q": 66800, "year": 1954, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "长江上游总闸口，控全流域 56% 面积；三峡蓄水后年输沙量从 5.01 亿吨锐减至 ~0.35 亿吨（减沙 93%），坝下枯水位明显下切。"
+    },
+    {
+      "id": "shashi",
+      "name": "湖北沙市",
+      "full_name": "湖北沙市水文站（荆江控制站）",
+      "segment": "长江中游上荆江",
+      "province": "湖北荆州",
+      "dist_to_estuary_km": 1660,
+      "basin_area_km2": 1009800,
+      "mean_q_m3s": 12600,
+      "q_min_ref": 3200,
+      "q_max_ref": 56000,
+      "is_tidal": false,
+      "datum_name": "冻结吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": { "defense": 41.5, "warning": 43.0, "guarantee": 45.0 },
+      "eco_min_q_m3s": 4500,
+      "manning_n_default": 0.026,
+      "channel_geom": { "z_ref": 30.5, "b0": 950, "ms": 20.0, "a_ref": 7400 },
+      "sediment": {
+        "pre_1984": 4.45, "soil_1985_2002": 3.85, "tgd_2003_2012": 0.56,
+        "jinsha1_2013_2020": 0.32, "jinsha2_2021_2025": 0.082,
+        "pre_tgd_mean_100m_t": 4.34, "post_tgd_2024_100m_t": 0.082, "beta": 2.40, "reservoir_regulated": true, "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 1.65,
+      "anchors": [
+        { "label": "枯水低流", "Q": 5000, "Z": 31.85, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 12600, "Z": 36.15, "dZ": 0.0 },
+        { "label": "常规汛期", "Q": 26000, "Z": 40.35, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 38500, "Z": 43.00, "dZ": 0.0 },
+        { "label": "保证水位工况", "Q": 48500, "Z": 45.00, "dZ": 0.0 },
+        { "label": "1998历史极值(45.22m)", "Q": 50500, "Z": 45.22, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "枯水低流", "q": 5200, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 12600, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "1998历史极值", "q": 50500, "year": 1998, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "荆江大堤防洪咽喉，警戒 43.0 m / 保证 44.5 m / 1998 最高 45.22 m；受三峡清水下泄影响冲刷下切最显著。"
+    },
+    {
+      "id": "jianli",
+      "name": "湖北监利",
+      "full_name": "湖北监利水文站（下荆江）",
+      "segment": "长江中游下荆江",
+      "province": "湖北监利",
+      "dist_to_estuary_km": 1445,
+      "basin_area_km2": 1026000,
+      "mean_q_m3s": 11500,
+      "q_min_ref": 3200,
+      "q_max_ref": 48000,
+      "is_tidal": false,
+      "datum_name": "冻结吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": { "defense": 33.5, "warning": 35.5, "guarantee": 37.23 },
+      "eco_min_q_m3s": 4200,
+      "manning_n_default": 0.025,
+      "channel_geom": { "z_ref": 24.5, "b0": 980, "ms": 22.0, "a_ref": 7100 },
+      "sediment": {
+        "pre_1984": 3.70, "soil_1985_2002": 3.25, "tgd_2003_2012": 0.72,
+        "jinsha1_2013_2020": 0.48, "jinsha2_2021_2025": 0.21,
+        "pre_tgd_mean_100m_t": 3.58, "post_tgd_2024_100m_t": 0.21, "beta": 2.20, "reservoir_regulated": true, "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 1.10,
+      "anchors": [
+        { "label": "枯水低流", "Q": 4600, "Z": 26.20, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 11500, "Z": 29.85, "dZ": 0.0 },
+        { "label": "常规汛期", "Q": 22000, "Z": 33.40, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 31000, "Z": 35.50, "dZ": 0.0 },
+        { "label": "保证水位工况", "Q": 39500, "Z": 37.23, "dZ": 0.0 },
+        { "label": "1998特大洪水", "Q": 45500, "Z": 38.30, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "四大家鱼产卵基流", "q": 11500, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "警戒工况", "q": 29000, "year": 2020, "tide": "mean", "surge": 0 },
+        { "name": "1998历史极值", "q": 45500, "year": 1998, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "下荆江弯曲河段控制站及四大家鱼产卵监测关键断面，警戒 35.0 m / 保证 37.0 m / 1998 最高 38.39 m。"
+    },
+    {
+      "id": "chenglingji",
+      "name": "螺山/城陵矶",
+      "full_name": "湖北螺山站（洞庭湖汇入干流总控）",
+      "segment": "洞庭湖出口汇入干流",
+      "province": "湖北洪湖/湖南岳阳",
+      "dist_to_estuary_km": 1350,
+      "basin_area_km2": 1294911,
+      "mean_q_m3s": 20200,
+      "q_min_ref": 4500,
+      "q_max_ref": 74000,
+      "is_tidal": false,
+      "datum_name": "冻结吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": { "defense": 30.5, "warning": 32.0, "guarantee": 34.01 },
+      "eco_min_q_m3s": 6500,
+      "manning_n_default": 0.025,
+      "channel_geom": { "z_ref": 19.5, "b0": 1180, "ms": 25.0, "a_ref": 10800 },
+      "sediment": {
+        "pre_1984": 4.25, "soil_1985_2002": 3.70, "tgd_2003_2012": 0.92,
+        "jinsha1_2013_2020": 0.68, "jinsha2_2021_2025": 0.48,
+        "pre_tgd_mean_100m_t": 4.09, "post_tgd_2024_100m_t": 0.48, "beta": 2.40, "reservoir_regulated": true, "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 0.60,
+      "anchors": [
+        { "label": "枯水低流", "Q": 6200, "Z": 21.10, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 20200, "Z": 26.50, "dZ": 0.0 },
+        { "label": "设防水位工况", "Q": 37000, "Z": 30.50, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 45000, "Z": 32.00, "dZ": 0.0 },
+        { "label": "保证水位工况", "Q": 58000, "Z": 34.01, "dZ": 0.0 },
+        { "label": "1954/1998特大洪", "Q": 68500, "Z": 34.95, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "洞庭枯水期", "q": 6500, "year": 2022, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 20200, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "保证水位红线", "q": 58500, "year": 2020, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "洞庭湖水系汇入长江干流咽喉，决定分洪调度核心水位（警戒 32.50 m / 保证 34.40 m / 1998 最高 35.94 m）。"
+    },
+    {
+      "id": "hankou",
+      "name": "武汉汉口",
+      "full_name": "武汉汉口水文站（武汉关）",
+      "segment": "长江中游核心控制段",
+      "province": "湖北武汉",
+      "dist_to_estuary_km": 1130,
+      "basin_area_km2": 1488036,
+      "mean_q_m3s": 23400,
+      "q_min_ref": 4500,
+      "q_max_ref": 78000,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": { "defense": 25.0, "warning": 27.3, "guarantee": 29.73 },
+      "eco_min_q_m3s": 7500,
+      "manning_n_default": 0.025,
+      "channel_geom": { "z_ref": 13.0, "b0": 1220, "ms": 26.0, "a_ref": 12500 },
+      "sediment": {
+        "pre_1984": 3.48, "soil_1985_2002": 2.74, "tgd_2003_2012": 0.93,
+        "jinsha1_2013_2020": 0.76, "jinsha2_2021_2025": 0.62,
+        "pre_tgd_mean_100m_t": 3.98, "post_tgd_2024_100m_t": 0.62, "beta": 1.25, "reservoir_regulated": true, "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 0.50,
+      "anchors": [
+        { "label": "2022极枯(8月31日)", "Q": 6500, "Z": 14.87, "dZ": 0.0 },
+        { "label": "枯水过渡", "Q": 11500, "Z": 17.30, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 23400, "Z": 20.65, "dZ": 0.0 },
+        { "label": "设防水位工况", "Q": 42000, "Z": 25.00, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 55500, "Z": 27.30, "dZ": 0.0 },
+        { "label": "2020汛期洪峰", "Q": 65500, "Z": 28.77, "dZ": 0.0 },
+        { "label": "1998未分洪大洪", "Q": 71100, "Z": 29.43, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "2022夏秋干旱", "q": 9500, "year": 2022, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 23400, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "2020汉口洪峰", "q": 65500, "year": 2020, "tide": "mean", "surge": 0 },
+        { "name": "1954武汉关极值", "q": 76100, "year": 1954, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "汉江汇入后长江中游核心控制站，设防 25.0 m / 警戒 27.30 m / 保证与1954最高 29.73 m（76,100 m³/s），2020年实测 28.77 m。"
+    },
+    {
+      "id": "hukou",
+      "name": "九江/湖口",
+      "full_name": "九江—湖口站（鄱阳湖汇流总控）",
+      "segment": "中下游分界（鄱阳湖口）",
+      "province": "江西九江",
+      "dist_to_estuary_km": 855,
+      "basin_area_km2": 1650000,
+      "mean_q_m3s": 27800,
+      "q_min_ref": 4600,
+      "q_max_ref": 89000,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": { "defense": 18.0, "warning": 19.5, "guarantee": 22.5 },
+      "eco_min_q_m3s": 9200,
+      "manning_n_default": 0.025,
+      "channel_geom": { "z_ref": 7.5, "b0": 1350, "ms": 28.0, "a_ref": 15200 },
+      "sediment": {
+        "pre_1984": 4.20, "soil_1985_2002": 3.15, "tgd_2003_2012": 1.18,
+        "jinsha1_2013_2020": 0.96, "jinsha2_2021_2025": 0.72,
+        "pre_tgd_mean_100m_t": 4.40, "post_tgd_2024_100m_t": 0.72, "beta": 1.85, "reservoir_regulated": true, "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 0.35,
+      "anchors": [
+        { "label": "极端枯水", "Q": 6000, "Z": 8.95, "dZ": 0.0 },
+        { "label": "多年平均", "Q": 27800, "Z": 14.35, "dZ": 0.0 },
+        { "label": "设防水位工况", "Q": 47500, "Z": 18.00, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 58000, "Z": 19.50, "dZ": 0.0 },
+        { "label": "2020实测极值(22.49m)", "Q": 82500, "Z": 22.49, "dZ": 0.0 },
+        { "label": "1998历史极值", "Q": 86000, "Z": 22.79, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "2022鄱阳湖大旱", "q": 8500, "year": 2022, "tide": "mean", "surge": 0 },
+        { "name": "多年平均态", "q": 27800, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "1998极值洪峰", "q": 84500, "year": 1998, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "鄱阳湖水系（16.2万km²）汇入干流控制节点，警戒 19.50 m / 保证 21.50 m / 1998 最高 22.79 m。"
+    },
+    {
+      "id": "datong",
+      "name": "安徽大通",
+      "full_name": "安徽大通水文站（入海总控断面）",
+      "segment": "长江下游潮区界上界",
+      "province": "安徽池州/铜陵",
+      "dist_to_estuary_km": 624,
+      "basin_area_km2": 1705383,
+      "mean_q_m3s": 28700,
+      "q_min_ref": 4620,
+      "q_max_ref": 92600,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.86,
+      "flood_levels": { "defense": 13.0, "warning": 14.4, "guarantee": 15.4 },
+      "eco_min_q_m3s": 10000,
+      "manning_n_default": 0.025,
+      "channel_geom": { "z_ref": 3.5, "b0": 1420, "ms": 30.0, "a_ref": 16500 },
+      "sediment": {
+        "pre_1984": 4.72, "soil_1985_2002": 3.44, "tgd_2003_2012": 1.45,
+        "jinsha1_2013_2020": 1.22, "jinsha2_2021_2025": 0.75,
+        "pre_tgd_mean_100m_t": 4.27, "post_tgd_2024_100m_t": 0.90, "beta": 2.0053, "reservoir_regulated": true, "use_18yr_bulletin": true
+      },
+      "pre_tgd_incision_offset_m": 0.30,
+      "anchors": [
+        { "label": "1979历史极枯", "Q": 4620, "Z": 4.25, "dZ": 0.0 },
+        { "label": "2022枯水低位(8月15日)", "Q": 11500, "Z": 6.84, "dZ": 0.0 },
+        { "label": "多年平均状态", "Q": 28700, "Z": 10.25, "dZ": 0.0 },
+        { "label": "设防水位工况", "Q": 49500, "Z": 13.00, "dZ": 0.0 },
+        { "label": "警戒水位工况", "Q": 62000, "Z": 14.40, "dZ": 0.0 },
+        { "label": "保证水位工况", "Q": 72500, "Z": 15.40, "dZ": 0.0 },
+        { "label": "2020实测洪峰(16.24m)", "Q": 83400, "Z": 16.24, "dZ": 0.0 },
+        { "label": "1954历史极值", "Q": 92600, "Z": 16.64, "dZ": 0.0 }
+      ],
+      "presets": [
+        { "name": "1979历史最小", "q": 4620, "year": 1979, "tide": "mean", "surge": 0 },
+        { "name": "2022夏秋枯水", "q": 11500, "year": 2022, "tide": "mean", "surge": 0 },
+        { "name": "2024公报均值", "q": 28859, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "2020历史第二洪峰", "q": 83600, "year": 2020, "tide": "mean", "surge": 0 }
+      ],
+      "notes": "控制全流域 94% 汇水面积，入海径流与输沙“总阀门”；2007–2024 连续 18 年公报实测率定，生态/压咸红线 10,000 m³/s。"
+    },
+    {
+      "id": "nanjing",
+      "name": "南京下关",
+      "full_name": "南京下关潮位站（强感潮河段）",
+      "segment": "长江下游南京感潮段",
+      "province": "江苏南京",
+      "dist_to_estuary_km": 434,
+      "basin_area_km2": 1720000,
+      "mean_q_m3s": 28700,
+      "q_min_ref": 4620,
+      "q_max_ref": 92600,
+      "is_tidal": true,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.86,
+      "flood_levels": { "defense": 8.50, "warning": 8.70, "guarantee": 10.22 },
+      "eco_min_q_m3s": 10000,
+      "manning_n_default": 0.025,
+      "channel_geom": { "z_ref": 1.54, "b0": 1320, "ms": 31.0, "a_ref": 18500 },
+      "sediment": {
+        "pre_1984": 4.72, "soil_1985_2002": 3.44, "tgd_2003_2012": 1.45,
+        "jinsha1_2013_2020": 1.22, "jinsha2_2021_2025": 0.75,
+        "pre_tgd_mean_100m_t": 4.27, "post_tgd_2024_100m_t": 0.90, "beta": 2.0053, "reservoir_regulated": true, "use_18yr_bulletin": true
+      },
+      "pre_tgd_incision_offset_m": 0.22,
+      "downstream_prop_coef": 0.50,
+      "anchors": [
+        { "label": "1979极枯基准", "Q": 4620, "Z": 2.15, "dZ": 1.22 },
+        { "label": "压咸临界(1月)", "Q": 10000, "Z": 3.05, "dZ": 1.02 },
+        { "label": "2022年8月枯水", "Q": 16700, "Z": 3.95, "dZ": 0.80 },
+        { "label": "多年平均态", "Q": 28700, "Z": 5.23, "dZ": 0.51 },
+        { "label": "7月汛期均值", "Q": 49800, "Z": 7.35, "dZ": 0.28 },
+        { "label": "警戒工况(8.70m)", "Q": 62000, "Z": 8.60, "dZ": 0.20 },
+        { "label": "2020特大洪(7月18/21日)", "Q": 83400, "Z": 10.16, "dZ": 0.16 }
+      ],
+      "presets": [
+        { "name": "1979历史极枯", "q": 4620, "year": 1979, "tide": "spring", "surge": 0 },
+        { "name": "多年平均态", "q": 28700, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "防汛警戒工况", "q": 61500, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "2020特大洪水", "q": 83600, "year": 2020, "tide": "spring", "surge": 0.15 }
+      ],
+      "notes": "典型径潮耦合控制站，警戒 8.70 m / 保证 10.22 m（吴淞），多年平均高/低潮位 5.48 / 4.97 m，12.5 m 深水航道终点。"
+    },
+    {
+      "id": "xuliujing",
+      "name": "江阴/徐六泾",
+      "full_name": "江阴—徐六泾河口控制断面",
+      "segment": "长江口分汊起点（强潮河口）",
+      "province": "江苏无锡/常熟",
+      "dist_to_estuary_km": 110,
+      "basin_area_km2": 1800000,
+      "mean_q_m3s": 29300,
+      "q_min_ref": 4800,
+      "q_max_ref": 93000,
+      "is_tidal": true,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.90,
+      "flood_levels": { "defense": 5.20, "warning": 5.90, "guarantee": 6.60 },
+      "eco_min_q_m3s": 10500,
+      "manning_n_default": 0.022,
+      "channel_geom": { "z_ref": 1.0, "b0": 4800, "ms": 95.0, "a_ref": 48000 },
+      "sediment": {
+        "pre_1984": 4.65, "soil_1985_2002": 3.38, "tgd_2003_2012": 1.42,
+        "jinsha1_2013_2020": 1.19, "jinsha2_2021_2025": 0.73,
+        "pre_tgd_mean_100m_t": 4.20, "post_tgd_2024_100m_t": 0.88, "beta": 2.0053, "reservoir_regulated": true, "use_18yr_bulletin": true
+      },
+      "pre_tgd_incision_offset_m": 0.08,
+      "downstream_prop_coef": 0.85,
+      "anchors": [
+        { "label": "极枯强潮", "Q": 5000, "Z": 2.15, "dZ": 2.75 },
+        { "label": "压咸临界", "Q": 10500, "Z": 2.38, "dZ": 2.62 },
+        { "label": "枯平过渡", "Q": 18000, "Z": 2.68, "dZ": 2.48 },
+        { "label": "多年平均态", "Q": 29300, "Z": 3.05, "dZ": 2.30 },
+        { "label": "常规汛期", "Q": 50000, "Z": 3.68, "dZ": 2.05 },
+        { "label": "2020洪潮叠加", "Q": 83600, "Z": 4.65, "dZ": 1.75 }
+      ],
+      "presets": [
+        { "name": "枯季强咸潮大潮", "q": 9500, "year": 2022, "tide": "spring", "surge": 0.30 },
+        { "name": "多年平均态", "q": 29300, "year": 2024, "tide": "mean", "surge": 0 },
+        { "name": "2020洪潮风暴潮", "q": 83600, "year": 2020, "tide": "spring", "surge": 0.65 }
+      ],
+      "notes": "长江口分汊起点，径潮流双向运动剧烈（徐六泾平均潮差 2.1–2.6 m，江阴警戒 5.90 m、2020最高 6.38 m），主导上海及苏南咸潮防御。"
+    }
+  ]
+}

@@ -1,0 +1,4777 @@
+{
+  "version": "6.0-verified-basin",
+  "basin_name": "长江流域干流国家级核心水文控制网（12站全流域版）",
+  "total_length_km": 6300,
+  "total_basin_area_km2": 1800000,
+  "data_sources": [
+    "Zenodo-22975242: Datong daily discharge 2003-2020 (6,575 daily observations, CWRC)",
+    "Figshare-14151623: ECNU/CWRC Datong annual sediment yield 1953-2018 & monthly distribution",
+    "Zenodo-6585905: CWRC 13-station Yangtze annual sediment load 1970-2017",
+    "MWR/CWRC Official Bulletins 2018-2025 (《中国河流泥沙公报》《长江泥沙公报》《三峡工程公报》《上海水资源公报》)"
+  ],
+  "daily_hydrograph_stats": {
+    "total_days": 6575,
+    "mean_w_2003_2025": 8619.0,
+    "mean_q_2003_2025": 27309.3,
+    "monthly_mean_q_m3s": [
+      14112.8,
+      14753.8,
+      20220.3,
+      24290.7,
+      31420.8,
+      40558.0,
+      48940.3,
+      42015.9,
+      34884.8,
+      26553.6,
+      20051.1,
+      15221.7
+    ],
+    "monthly_runoff_share": [
+      0.0424,
+      0.0443,
+      0.0607,
+      0.0729,
+      0.0944,
+      0.1218,
+      0.147,
+      0.1262,
+      0.1048,
+      0.0797,
+      0.0602,
+      0.0457
+    ],
+    "q_max_to_mean_ratio": 2.048,
+    "q_min_to_mean_ratio": 0.403,
+    "q_p90_to_mean_ratio": 1.646,
+    "q_p10_to_mean_ratio": 0.476,
+    "daily_shape_36_quantiles": [
+      0.3827,
+      0.4106,
+      0.4372,
+      0.4624,
+      0.4846,
+      0.5145,
+      0.5405,
+      0.5683,
+      0.5995,
+      0.6249,
+      0.6487,
+      0.6713,
+      0.6999,
+      0.728,
+      0.7522,
+      0.7902,
+      0.8349,
+      0.8769,
+      0.9266,
+      0.9726,
+      1.0108,
+      1.0525,
+      1.1082,
+      1.1689,
+      1.2319,
+      1.2949,
+      1.3508,
+      1.4077,
+      1.4532,
+      1.4886,
+      1.5482,
+      1.6149,
+      1.6706,
+      1.7428,
+      1.8461,
+      2.0539
+    ]
+  },
+  "datong_sediment_18yr": {
+    "model_type": "threshold_stage_ramp_powerlaw_23yr_v71",
+    "ref_year": 2014,
+    "w_crit_100m_m3": 2500.0,
+    "l2_reg": 0.02,
+    "alpha": 1.54615,
+    "b0": 0.43183,
+    "smear": 1.00395,
+    "beta": 1.3839,
+    "step_tgd_135_156": 0.18437,
+    "step_baihetan_ramp": -0.07934,
+    "step_jinsha1_2013": 0.0,
+    "step_jinsha2_2021": -0.07934,
+    "trend_per_decade": -0.27077,
+    "decay_lambda": 0.02708,
+    "train_metrics": {
+      "n": 23,
+      "r2": 0.9465,
+      "rmse": 0.1009,
+      "mae": 0.0839,
+      "mape_pct": 7.31
+    },
+    "loocv_metrics": {
+      "n": 23,
+      "r2": 0.9109,
+      "rmse": 0.1303,
+      "mae": 0.1074,
+      "mape_pct": 9.35
+    },
+    "inverse_runoff_metrics": {
+      "n": 23,
+      "r2": 0.9064,
+      "rmse": 375.9561,
+      "mae": 312.2244,
+      "mape_pct": 3.7
+    },
+    "blind_2025": {
+      "obs_ws": 0.541,
+      "pred_ws": 0.5072,
+      "err_pct": -6.25
+    },
+    "records": [
+      {
+        "year": 2003,
+        "W": 9247.9,
+        "Ws": 2.06,
+        "pred_ws": 2.1635,
+        "loocv_ws": 2.2133,
+        "loocv_err_pct": 7.4
+      },
+      {
+        "year": 2004,
+        "W": 7884.0,
+        "Ws": 1.47,
+        "pred_ws": 1.5406,
+        "loocv_ws": 1.5704,
+        "loocv_err_pct": 6.8
+      },
+      {
+        "year": 2005,
+        "W": 9011.3,
+        "Ws": 2.16,
+        "pred_ws": 1.9507,
+        "loocv_ws": 1.8578,
+        "loocv_err_pct": -14.0
+      },
+      {
+        "year": 2006,
+        "W": 6885.8,
+        "Ws": 0.848,
+        "pred_ws": 0.9929,
+        "loocv_ws": 1.032,
+        "loocv_err_pct": 21.7
+      },
+      {
+        "year": 2007,
+        "W": 7707.9,
+        "Ws": 1.38,
+        "pred_ws": 1.2257,
+        "loocv_ws": 1.2071,
+        "loocv_err_pct": -12.5
+      },
+      {
+        "year": 2008,
+        "W": 8290.8,
+        "Ws": 1.3,
+        "pred_ws": 1.2716,
+        "loocv_ws": 1.2615,
+        "loocv_err_pct": -3.0
+      },
+      {
+        "year": 2009,
+        "W": 7818.7,
+        "Ws": 1.11,
+        "pred_ws": 1.1003,
+        "loocv_ws": 1.0973,
+        "loocv_err_pct": -1.1
+      },
+      {
+        "year": 2010,
+        "W": 10216.9,
+        "Ws": 1.85,
+        "pred_ws": 1.7924,
+        "loocv_ws": 1.7679,
+        "loocv_err_pct": -4.4
+      },
+      {
+        "year": 2011,
+        "W": 6671.0,
+        "Ws": 0.718,
+        "pred_ws": 0.7445,
+        "loocv_ws": 0.7539,
+        "loocv_err_pct": 5.0
+      },
+      {
+        "year": 2012,
+        "W": 10018.8,
+        "Ws": 1.61,
+        "pred_ws": 1.6379,
+        "loocv_ws": 1.6424,
+        "loocv_err_pct": 2.0
+      },
+      {
+        "year": 2013,
+        "W": 7878.1,
+        "Ws": 1.17,
+        "pred_ws": 1.0026,
+        "loocv_ws": 0.9839,
+        "loocv_err_pct": -15.9
+      },
+      {
+        "year": 2014,
+        "W": 8919.2,
+        "Ws": 1.2,
+        "pred_ws": 1.2466,
+        "loocv_ws": 1.2501,
+        "loocv_err_pct": 4.2
+      },
+      {
+        "year": 2015,
+        "W": 9139.2,
+        "Ws": 1.16,
+        "pred_ws": 1.2712,
+        "loocv_ws": 1.2807,
+        "loocv_err_pct": 10.4
+      },
+      {
+        "year": 2016,
+        "W": 10454.5,
+        "Ws": 1.52,
+        "pred_ws": 1.5889,
+        "loocv_ws": 1.599,
+        "loocv_err_pct": 5.2
+      },
+      {
+        "year": 2017,
+        "W": 9378.0,
+        "Ws": 1.22,
+        "pred_ws": 1.2646,
+        "loocv_ws": 1.2701,
+        "loocv_err_pct": 4.1
+      },
+      {
+        "year": 2018,
+        "W": 8028.5,
+        "Ws": 1.04,
+        "pred_ws": 0.9097,
+        "loocv_ws": 0.8699,
+        "loocv_err_pct": -16.4
+      },
+      {
+        "year": 2019,
+        "W": 9334.1,
+        "Ws": 1.1,
+        "pred_ws": 1.1873,
+        "loocv_ws": 1.2089,
+        "loocv_err_pct": 9.9
+      },
+      {
+        "year": 2020,
+        "W": 11182.6,
+        "Ws": 1.64,
+        "pred_ws": 1.6095,
+        "loocv_ws": 1.5962,
+        "loocv_err_pct": -2.7
+      },
+      {
+        "year": 2021,
+        "W": 9646.0,
+        "Ws": 1.02,
+        "pred_ws": 1.1544,
+        "loocv_ws": 1.1746,
+        "loocv_err_pct": 15.2
+      },
+      {
+        "year": 2022,
+        "W": 7712.0,
+        "Ws": 0.665,
+        "pred_ws": 0.695,
+        "loocv_ws": 0.7047,
+        "loocv_err_pct": 6.0
+      },
+      {
+        "year": 2023,
+        "W": 6720.0,
+        "Ws": 0.445,
+        "pred_ws": 0.505,
+        "loocv_ws": 0.5307,
+        "loocv_err_pct": 19.3
+      },
+      {
+        "year": 2024,
+        "W": 9126.0,
+        "Ws": 1.08,
+        "pred_ws": 0.9178,
+        "loocv_ws": 0.8474,
+        "loocv_err_pct": -21.5
+      },
+      {
+        "year": 2025,
+        "W": 6966.0,
+        "Ws": 0.541,
+        "pred_ws": 0.5174,
+        "loocv_ws": 0.5072,
+        "loocv_err_pct": -6.3
+      }
+    ]
+  },
+  "datong_sediment_23yr": {
+    "model_type": "threshold_stage_ramp_powerlaw_23yr_v71",
+    "ref_year": 2014,
+    "w_crit_100m_m3": 2500.0,
+    "l2_reg": 0.02,
+    "alpha": 1.54615,
+    "b0": 0.43183,
+    "smear": 1.00395,
+    "beta": 1.3839,
+    "step_tgd_135_156": 0.18437,
+    "step_baihetan_ramp": -0.07934,
+    "step_jinsha1_2013": 0.0,
+    "step_jinsha2_2021": -0.07934,
+    "trend_per_decade": -0.27077,
+    "decay_lambda": 0.02708,
+    "train_metrics": {
+      "n": 23,
+      "r2": 0.9465,
+      "rmse": 0.1009,
+      "mae": 0.0839,
+      "mape_pct": 7.31
+    },
+    "loocv_metrics": {
+      "n": 23,
+      "r2": 0.9109,
+      "rmse": 0.1303,
+      "mae": 0.1074,
+      "mape_pct": 9.35
+    },
+    "inverse_runoff_metrics": {
+      "n": 23,
+      "r2": 0.9064,
+      "rmse": 375.9561,
+      "mae": 312.2244,
+      "mape_pct": 3.7
+    },
+    "blind_2025": {
+      "obs_ws": 0.541,
+      "pred_ws": 0.5072,
+      "err_pct": -6.25
+    },
+    "records": [
+      {
+        "year": 2003,
+        "W": 9247.9,
+        "Ws": 2.06,
+        "pred_ws": 2.1635,
+        "loocv_ws": 2.2133,
+        "loocv_err_pct": 7.4
+      },
+      {
+        "year": 2004,
+        "W": 7884.0,
+        "Ws": 1.47,
+        "pred_ws": 1.5406,
+        "loocv_ws": 1.5704,
+        "loocv_err_pct": 6.8
+      },
+      {
+        "year": 2005,
+        "W": 9011.3,
+        "Ws": 2.16,
+        "pred_ws": 1.9507,
+        "loocv_ws": 1.8578,
+        "loocv_err_pct": -14.0
+      },
+      {
+        "year": 2006,
+        "W": 6885.8,
+        "Ws": 0.848,
+        "pred_ws": 0.9929,
+        "loocv_ws": 1.032,
+        "loocv_err_pct": 21.7
+      },
+      {
+        "year": 2007,
+        "W": 7707.9,
+        "Ws": 1.38,
+        "pred_ws": 1.2257,
+        "loocv_ws": 1.2071,
+        "loocv_err_pct": -12.5
+      },
+      {
+        "year": 2008,
+        "W": 8290.8,
+        "Ws": 1.3,
+        "pred_ws": 1.2716,
+        "loocv_ws": 1.2615,
+        "loocv_err_pct": -3.0
+      },
+      {
+        "year": 2009,
+        "W": 7818.7,
+        "Ws": 1.11,
+        "pred_ws": 1.1003,
+        "loocv_ws": 1.0973,
+        "loocv_err_pct": -1.1
+      },
+      {
+        "year": 2010,
+        "W": 10216.9,
+        "Ws": 1.85,
+        "pred_ws": 1.7924,
+        "loocv_ws": 1.7679,
+        "loocv_err_pct": -4.4
+      },
+      {
+        "year": 2011,
+        "W": 6671.0,
+        "Ws": 0.718,
+        "pred_ws": 0.7445,
+        "loocv_ws": 0.7539,
+        "loocv_err_pct": 5.0
+      },
+      {
+        "year": 2012,
+        "W": 10018.8,
+        "Ws": 1.61,
+        "pred_ws": 1.6379,
+        "loocv_ws": 1.6424,
+        "loocv_err_pct": 2.0
+      },
+      {
+        "year": 2013,
+        "W": 7878.1,
+        "Ws": 1.17,
+        "pred_ws": 1.0026,
+        "loocv_ws": 0.9839,
+        "loocv_err_pct": -15.9
+      },
+      {
+        "year": 2014,
+        "W": 8919.2,
+        "Ws": 1.2,
+        "pred_ws": 1.2466,
+        "loocv_ws": 1.2501,
+        "loocv_err_pct": 4.2
+      },
+      {
+        "year": 2015,
+        "W": 9139.2,
+        "Ws": 1.16,
+        "pred_ws": 1.2712,
+        "loocv_ws": 1.2807,
+        "loocv_err_pct": 10.4
+      },
+      {
+        "year": 2016,
+        "W": 10454.5,
+        "Ws": 1.52,
+        "pred_ws": 1.5889,
+        "loocv_ws": 1.599,
+        "loocv_err_pct": 5.2
+      },
+      {
+        "year": 2017,
+        "W": 9378.0,
+        "Ws": 1.22,
+        "pred_ws": 1.2646,
+        "loocv_ws": 1.2701,
+        "loocv_err_pct": 4.1
+      },
+      {
+        "year": 2018,
+        "W": 8028.5,
+        "Ws": 1.04,
+        "pred_ws": 0.9097,
+        "loocv_ws": 0.8699,
+        "loocv_err_pct": -16.4
+      },
+      {
+        "year": 2019,
+        "W": 9334.1,
+        "Ws": 1.1,
+        "pred_ws": 1.1873,
+        "loocv_ws": 1.2089,
+        "loocv_err_pct": 9.9
+      },
+      {
+        "year": 2020,
+        "W": 11182.6,
+        "Ws": 1.64,
+        "pred_ws": 1.6095,
+        "loocv_ws": 1.5962,
+        "loocv_err_pct": -2.7
+      },
+      {
+        "year": 2021,
+        "W": 9646.0,
+        "Ws": 1.02,
+        "pred_ws": 1.1544,
+        "loocv_ws": 1.1746,
+        "loocv_err_pct": 15.2
+      },
+      {
+        "year": 2022,
+        "W": 7712.0,
+        "Ws": 0.665,
+        "pred_ws": 0.695,
+        "loocv_ws": 0.7047,
+        "loocv_err_pct": 6.0
+      },
+      {
+        "year": 2023,
+        "W": 6720.0,
+        "Ws": 0.445,
+        "pred_ws": 0.505,
+        "loocv_ws": 0.5307,
+        "loocv_err_pct": 19.3
+      },
+      {
+        "year": 2024,
+        "W": 9126.0,
+        "Ws": 1.08,
+        "pred_ws": 0.9178,
+        "loocv_ws": 0.8474,
+        "loocv_err_pct": -21.5
+      },
+      {
+        "year": 2025,
+        "W": 6966.0,
+        "Ws": 0.541,
+        "pred_ws": 0.5174,
+        "loocv_ws": 0.5072,
+        "loocv_err_pct": -6.3
+      }
+    ]
+  },
+  "multistation_sediment_backtest": {
+    "metrics": {
+      "n": 50,
+      "r2": 0.9632,
+      "rmse": 0.1153,
+      "mae": 0.0793,
+      "mape_pct": 13.33
+    },
+    "records": [
+      {
+        "station_id": "zhimenda",
+        "station_name": "直门达",
+        "year": 2021,
+        "obs_w": 191.0,
+        "obs_ws": 0.162,
+        "pred_ws": 0.1063,
+        "err_pct": -34.4,
+        "era": "江源天然产流产沙区",
+        "source": "2021年中国河流泥沙公报/河海大学引述"
+      },
+      {
+        "station_id": "zhimenda",
+        "station_name": "直门达",
+        "year": 2022,
+        "obs_w": 193.0,
+        "obs_ws": 0.071,
+        "pred_ws": 0.1081,
+        "err_pct": 52.3,
+        "era": "江源天然产流产沙区",
+        "source": "2022年中国河流泥沙公报(水利部)"
+      },
+      {
+        "station_id": "xiangjiaba",
+        "station_name": "向家坝/屏山",
+        "year": 2021,
+        "obs_w": 1230.0,
+        "obs_ws": 0.0038,
+        "pred_ws": 0.0043,
+        "err_pct": 14.3,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2021年中国河流泥沙公报(偏小14%/减沙99%)"
+      },
+      {
+        "station_id": "xiangjiaba",
+        "station_name": "向家坝/屏山",
+        "year": 2022,
+        "obs_w": 1280.0,
+        "obs_ws": 0.0053,
+        "pred_ws": 0.0047,
+        "err_pct": -11.4,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年中国河流泥沙公报(偏小10%/减沙~100%)"
+      },
+      {
+        "station_id": "cuntan",
+        "station_name": "重庆寸滩",
+        "year": 2010,
+        "obs_w": 3400.0,
+        "obs_ws": 1.713,
+        "pred_ws": 1.3049,
+        "err_pct": -23.8,
+        "era": "三峡蓄水运行期（2003–2012）",
+        "source": "2010年CWRC泥沙公报"
+      },
+      {
+        "station_id": "cuntan",
+        "station_name": "重庆寸滩",
+        "year": 2018,
+        "obs_w": 3932.0,
+        "obs_ws": 0.54,
+        "pred_ws": 0.6826,
+        "err_pct": 26.4,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "2018年长江泥沙公报(cjh.com.cn)"
+      },
+      {
+        "station_id": "cuntan",
+        "station_name": "重庆寸滩",
+        "year": 2020,
+        "obs_w": 4480.0,
+        "obs_ws": 1.31,
+        "pred_ws": 1.0363,
+        "err_pct": -20.9,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "2020年长江泥沙公报(hhu.edu.cn)"
+      },
+      {
+        "station_id": "cuntan",
+        "station_name": "重庆寸滩",
+        "year": 2021,
+        "obs_w": 3520.0,
+        "obs_ws": 0.27,
+        "pred_ws": 0.3369,
+        "err_pct": 24.8,
+        "era": "白鹤滩初期蓄水过渡期（2021）",
+        "source": "2021年长江泥沙公报(基本持平/2700万吨)"
+      },
+      {
+        "station_id": "cuntan",
+        "station_name": "重庆寸滩",
+        "year": 2022,
+        "obs_w": 2770.0,
+        "obs_ws": 0.12,
+        "pred_ws": 0.1174,
+        "err_pct": -2.2,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年中国河流泥沙公报(偏小17%/偏小96%)"
+      },
+      {
+        "station_id": "yichang",
+        "station_name": "湖北宜昌",
+        "year": 2010,
+        "obs_w": 4048.0,
+        "obs_ws": 0.265,
+        "pred_ws": 0.2471,
+        "err_pct": -6.8,
+        "era": "三峡蓄水运行期（2003–2012）",
+        "source": "2010年CWRC泥沙公报"
+      },
+      {
+        "station_id": "yichang",
+        "station_name": "湖北宜昌",
+        "year": 2018,
+        "obs_w": 4651.0,
+        "obs_ws": 0.13,
+        "pred_ws": 0.2378,
+        "err_pct": 82.9,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "2018年长江泥沙公报(cjh.com.cn)"
+      },
+      {
+        "station_id": "yichang",
+        "station_name": "湖北宜昌",
+        "year": 2020,
+        "obs_w": 4733.0,
+        "obs_ws": 0.468,
+        "pred_ws": 0.2559,
+        "err_pct": -45.3,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "2020年三峡工程公报/长江航道局报告"
+      },
+      {
+        "station_id": "yichang",
+        "station_name": "湖北宜昌",
+        "year": 2021,
+        "obs_w": 4560.0,
+        "obs_ws": 0.111,
+        "pred_ws": 0.1126,
+        "err_pct": 1.5,
+        "era": "白鹤滩初期蓄水过渡期（2021）",
+        "source": "2021年长江泥沙公报(偏大9%/1110万吨)"
+      },
+      {
+        "station_id": "yichang",
+        "station_name": "湖北宜昌",
+        "year": 2022,
+        "obs_w": 3623.0,
+        "obs_ws": 0.0276,
+        "pred_ws": 0.0249,
+        "err_pct": -9.8,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年中国河流泥沙公报/三峡工程公报(276万吨)"
+      },
+      {
+        "station_id": "yichang",
+        "station_name": "湖北宜昌",
+        "year": 2023,
+        "obs_w": 3505.0,
+        "obs_ws": 0.0195,
+        "pred_ws": 0.0217,
+        "err_pct": 11.1,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2023年三峡工程公报(195万吨)"
+      },
+      {
+        "station_id": "shashi",
+        "station_name": "湖北沙市",
+        "year": 2022,
+        "obs_w": 3411.0,
+        "obs_ws": 0.0616,
+        "pred_ws": 0.0584,
+        "err_pct": -5.2,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年三峡工程公报(616万吨)"
+      },
+      {
+        "station_id": "shashi",
+        "station_name": "湖北沙市",
+        "year": 2023,
+        "obs_w": 3330.0,
+        "obs_ws": 0.0523,
+        "pred_ws": 0.0551,
+        "err_pct": 5.4,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2023年三峡工程公报(523万吨)"
+      },
+      {
+        "station_id": "jianli",
+        "station_name": "湖北监利",
+        "year": 2022,
+        "obs_w": 3368.0,
+        "obs_ws": 0.198,
+        "pred_ws": 0.1636,
+        "err_pct": -17.4,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年三峡工程公报(1980万吨)"
+      },
+      {
+        "station_id": "jianli",
+        "station_name": "湖北监利",
+        "year": 2023,
+        "obs_w": 3309.0,
+        "obs_ws": 0.13,
+        "pred_ws": 0.1574,
+        "err_pct": 21.0,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2023年三峡工程公报(1300万吨)"
+      },
+      {
+        "station_id": "chenglingji",
+        "station_name": "螺山/城陵矶",
+        "year": 2022,
+        "obs_w": 5627.0,
+        "obs_ws": 0.428,
+        "pred_ws": 0.4172,
+        "err_pct": -2.5,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年三峡工程公报(螺山4280万吨)"
+      },
+      {
+        "station_id": "chenglingji",
+        "station_name": "螺山/城陵矶",
+        "year": 2023,
+        "obs_w": 4685.0,
+        "obs_ws": 0.262,
+        "pred_ws": 0.2688,
+        "err_pct": 2.6,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2023年三峡工程公报(螺山2620万吨)"
+      },
+      {
+        "station_id": "hankou",
+        "station_name": "武汉汉口",
+        "year": 2010,
+        "obs_w": 7472.0,
+        "obs_ws": 0.908,
+        "pred_ws": 0.9438,
+        "err_pct": 3.9,
+        "era": "三峡蓄水运行期（2003–2012）",
+        "source": "2010年CWRC泥沙公报"
+      },
+      {
+        "station_id": "hankou",
+        "station_name": "武汉汉口",
+        "year": 2018,
+        "obs_w": 6758.0,
+        "obs_ws": 0.94,
+        "pred_ws": 0.7646,
+        "err_pct": -18.7,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "2018年长江泥沙公报(cjh.com.cn)"
+      },
+      {
+        "station_id": "hankou",
+        "station_name": "武汉汉口",
+        "year": 2020,
+        "obs_w": 8970.0,
+        "obs_ws": 0.886,
+        "pred_ws": 1.0893,
+        "err_pct": 22.9,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "2020年长江泥沙公报/长江航道局报告"
+      },
+      {
+        "station_id": "hankou",
+        "station_name": "武汉汉口",
+        "year": 2021,
+        "obs_w": 7952.0,
+        "obs_ws": 0.86,
+        "pred_ws": 0.6966,
+        "err_pct": -19.0,
+        "era": "白鹤滩初期蓄水过渡期（2021）",
+        "source": "2021年长江泥沙公报(hhu.edu.cn)"
+      },
+      {
+        "station_id": "hankou",
+        "station_name": "武汉汉口",
+        "year": 2022,
+        "obs_w": 6009.0,
+        "obs_ws": 0.363,
+        "pred_ws": 0.385,
+        "err_pct": 6.1,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年中国河流泥沙公报/三峡工程公报(3630万吨)"
+      },
+      {
+        "station_id": "hankou",
+        "station_name": "武汉汉口",
+        "year": 2023,
+        "obs_w": 5189.0,
+        "obs_ws": 0.34,
+        "pred_ws": 0.3205,
+        "err_pct": -5.7,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2023年三峡工程公报(3400万吨)"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2003,
+        "obs_w": 9247.9,
+        "obs_ws": 2.06,
+        "pred_ws": 2.1635,
+        "err_pct": 5.0,
+        "era": "三峡围堰 135m 初期（2003–2005）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2004,
+        "obs_w": 7884.0,
+        "obs_ws": 1.47,
+        "pred_ws": 1.5406,
+        "err_pct": 4.8,
+        "era": "三峡围堰 135m 初期（2003–2005）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2005,
+        "obs_w": 9011.3,
+        "obs_ws": 2.16,
+        "pred_ws": 1.9507,
+        "err_pct": -9.7,
+        "era": "三峡围堰 135m 初期（2003–2005）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2006,
+        "obs_w": 6885.8,
+        "obs_ws": 0.848,
+        "pred_ws": 0.9929,
+        "err_pct": 17.1,
+        "era": "三峡 156/175m 蓄水运行期（2006–2012）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2007,
+        "obs_w": 7707.9,
+        "obs_ws": 1.38,
+        "pred_ws": 1.2257,
+        "err_pct": -11.2,
+        "era": "三峡 156/175m 蓄水运行期（2006–2012）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2008,
+        "obs_w": 8290.8,
+        "obs_ws": 1.3,
+        "pred_ws": 1.2716,
+        "err_pct": -2.2,
+        "era": "三峡 156/175m 蓄水运行期（2006–2012）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2009,
+        "obs_w": 7818.7,
+        "obs_ws": 1.11,
+        "pred_ws": 1.1003,
+        "err_pct": -0.9,
+        "era": "三峡 156/175m 蓄水运行期（2006–2012）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2010,
+        "obs_w": 10216.9,
+        "obs_ws": 1.85,
+        "pred_ws": 1.7924,
+        "err_pct": -3.1,
+        "era": "三峡 156/175m 蓄水运行期（2006–2012）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2011,
+        "obs_w": 6671.0,
+        "obs_ws": 0.718,
+        "pred_ws": 0.7445,
+        "err_pct": 3.7,
+        "era": "三峡 156/175m 蓄水运行期（2006–2012）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2012,
+        "obs_w": 10018.8,
+        "obs_ws": 1.61,
+        "pred_ws": 1.6379,
+        "err_pct": 1.7,
+        "era": "三峡 156/175m 蓄水运行期（2006–2012）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2013,
+        "obs_w": 7878.1,
+        "obs_ws": 1.17,
+        "pred_ws": 1.0026,
+        "err_pct": -14.3,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2014,
+        "obs_w": 8919.2,
+        "obs_ws": 1.2,
+        "pred_ws": 1.2466,
+        "err_pct": 3.9,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2015,
+        "obs_w": 9139.2,
+        "obs_ws": 1.16,
+        "pred_ws": 1.2712,
+        "err_pct": 9.6,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2016,
+        "obs_w": 10454.5,
+        "obs_ws": 1.52,
+        "pred_ws": 1.5889,
+        "err_pct": 4.5,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2017,
+        "obs_w": 9378.0,
+        "obs_ws": 1.22,
+        "pred_ws": 1.2646,
+        "err_pct": 3.7,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2018,
+        "obs_w": 8028.5,
+        "obs_ws": 1.04,
+        "pred_ws": 0.9097,
+        "err_pct": -12.5,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2019,
+        "obs_w": 9334.1,
+        "obs_ws": 1.1,
+        "pred_ws": 1.1873,
+        "err_pct": 7.9,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2020,
+        "obs_w": 11182.6,
+        "obs_ws": 1.64,
+        "pred_ws": 1.6095,
+        "err_pct": -1.9,
+        "era": "金沙江下游向溪梯级期（2013–2020）",
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2021,
+        "obs_w": 9646.0,
+        "obs_ws": 1.02,
+        "pred_ws": 1.1544,
+        "err_pct": 13.2,
+        "era": "白鹤滩初期蓄水过渡期（2021）",
+        "source": "2021年中国河流泥沙公报/上海水务局公报"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2022,
+        "obs_w": 7712.0,
+        "obs_ws": 0.665,
+        "pred_ws": 0.695,
+        "err_pct": 4.5,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2022年中国河流泥沙公报(水利部)"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2023,
+        "obs_w": 6720.0,
+        "obs_ws": 0.445,
+        "pred_ws": 0.5051,
+        "err_pct": 13.5,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2023年三峡工程公报/中国河流泥沙公报"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2024,
+        "obs_w": 9126.0,
+        "obs_ws": 1.08,
+        "pred_ws": 0.9178,
+        "err_pct": -15.0,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2024年长江泥沙公报(长江委)"
+      },
+      {
+        "station_id": "datong",
+        "station_name": "安徽大通",
+        "year": 2025,
+        "obs_w": 6966.0,
+        "obs_ws": 0.541,
+        "pred_ws": 0.5175,
+        "err_pct": -4.4,
+        "era": "乌白超级梯级全面运行期（2022–2026+）",
+        "source": "2025年长江泥沙公报(水利部)"
+      }
+    ]
+  },
+  "official_historical_reference": {
+    "datong": {
+      "2003": {
+        "W": 9247.9,
+        "Ws": 2.06,
+        "Q_mean": 29324.9,
+        "S_mean": 0.2228,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2004": {
+        "W": 7884.0,
+        "Ws": 1.47,
+        "Q_mean": 24931.7,
+        "S_mean": 0.1865,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2005": {
+        "W": 9011.3,
+        "Ws": 2.16,
+        "Q_mean": 28574.7,
+        "S_mean": 0.2397,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2006": {
+        "W": 6885.8,
+        "Ws": 0.848,
+        "Q_mean": 21834.7,
+        "S_mean": 0.1232,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2007": {
+        "W": 7707.9,
+        "Ws": 1.38,
+        "Q_mean": 24441.7,
+        "S_mean": 0.179,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2008": {
+        "W": 8290.8,
+        "Ws": 1.3,
+        "Q_mean": 26218.0,
+        "S_mean": 0.1568,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2009": {
+        "W": 7818.7,
+        "Ws": 1.11,
+        "Q_mean": 24792.9,
+        "S_mean": 0.142,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2010": {
+        "W": 10216.9,
+        "Ws": 1.85,
+        "Q_mean": 32397.5,
+        "S_mean": 0.1811,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2011": {
+        "W": 6671.0,
+        "Ws": 0.718,
+        "Q_mean": 21153.7,
+        "S_mean": 0.1076,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2012": {
+        "W": 10018.8,
+        "Ws": 1.61,
+        "Q_mean": 31682.5,
+        "S_mean": 0.1607,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2013": {
+        "W": 7878.1,
+        "Ws": 1.17,
+        "Q_mean": 24981.4,
+        "S_mean": 0.1485,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2014": {
+        "W": 8919.2,
+        "Ws": 1.2,
+        "Q_mean": 28282.5,
+        "S_mean": 0.1345,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2015": {
+        "W": 9139.2,
+        "Ws": 1.16,
+        "Q_mean": 28980.3,
+        "S_mean": 0.1269,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2016": {
+        "W": 10454.5,
+        "Ws": 1.52,
+        "Q_mean": 33060.4,
+        "S_mean": 0.1454,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2017": {
+        "W": 9378.0,
+        "Ws": 1.22,
+        "Q_mean": 29737.5,
+        "S_mean": 0.1301,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2018": {
+        "W": 8028.5,
+        "Ws": 1.04,
+        "Q_mean": 25458.1,
+        "S_mean": 0.1295,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2019": {
+        "W": 9334.1,
+        "Ws": 1.1,
+        "Q_mean": 29598.4,
+        "S_mean": 0.1178,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2020": {
+        "W": 11182.6,
+        "Ws": 1.64,
+        "Q_mean": 35362.8,
+        "S_mean": 0.1467,
+        "source": "Zenodo-22975242逐日实测(CWRC)+ECNU/CWRC官方泥沙"
+      },
+      "2021": {
+        "W": 9646.0,
+        "Ws": 1.02,
+        "Q_mean": 30587.3,
+        "S_mean": 0.1057,
+        "source": "2021年中国河流泥沙公报/上海水务局公报"
+      },
+      "2022": {
+        "W": 7712.0,
+        "Ws": 0.665,
+        "Q_mean": 24454.6,
+        "S_mean": 0.0862,
+        "source": "2022年中国河流泥沙公报(水利部)"
+      },
+      "2023": {
+        "W": 6720.0,
+        "Ws": 0.445,
+        "Q_mean": 21309.0,
+        "S_mean": 0.0662,
+        "source": "2023年三峡工程公报/中国河流泥沙公报"
+      },
+      "2024": {
+        "W": 9126.0,
+        "Ws": 1.08,
+        "Q_mean": 28859.3,
+        "S_mean": 0.1183,
+        "source": "2024年长江泥沙公报(长江委)"
+      },
+      "2025": {
+        "W": 6966.0,
+        "Ws": 0.541,
+        "Q_mean": 22089.0,
+        "S_mean": 0.0777,
+        "source": "2025年长江泥沙公报(水利部)"
+      }
+    },
+    "zhimenda": {
+      "2021": {
+        "W": 191.0,
+        "Ws": 0.162,
+        "Q_mean": 605.7,
+        "S_mean": 0.8482,
+        "source": "2021年中国河流泥沙公报/河海大学引述"
+      },
+      "2022": {
+        "W": 193.0,
+        "Ws": 0.071,
+        "Q_mean": 612.0,
+        "S_mean": 0.3679,
+        "source": "2022年中国河流泥沙公报(水利部)"
+      }
+    },
+    "xiangjiaba": {
+      "2021": {
+        "W": 1230.0,
+        "Ws": 0.0038,
+        "Q_mean": 3900.3,
+        "S_mean": 0.0031,
+        "source": "2021年中国河流泥沙公报(偏小14%/减沙99%)"
+      },
+      "2022": {
+        "W": 1280.0,
+        "Ws": 0.0053,
+        "Q_mean": 4058.9,
+        "S_mean": 0.0041,
+        "source": "2022年中国河流泥沙公报(偏小10%/减沙~100%)"
+      }
+    },
+    "cuntan": {
+      "2010": {
+        "W": 3400.0,
+        "Ws": 1.713,
+        "Q_mean": 10781.3,
+        "S_mean": 0.5038,
+        "source": "2010年CWRC泥沙公报"
+      },
+      "2018": {
+        "W": 3932.0,
+        "Ws": 0.54,
+        "Q_mean": 12468.3,
+        "S_mean": 0.1373,
+        "source": "2018年长江泥沙公报(cjh.com.cn)"
+      },
+      "2020": {
+        "W": 4480.0,
+        "Ws": 1.31,
+        "Q_mean": 14167.2,
+        "S_mean": 0.2924,
+        "source": "2020年长江泥沙公报(hhu.edu.cn)"
+      },
+      "2021": {
+        "W": 3520.0,
+        "Ws": 0.27,
+        "Q_mean": 11161.8,
+        "S_mean": 0.0767,
+        "source": "2021年长江泥沙公报(基本持平/2700万吨)"
+      },
+      "2022": {
+        "W": 2770.0,
+        "Ws": 0.12,
+        "Q_mean": 8783.6,
+        "S_mean": 0.0433,
+        "source": "2022年中国河流泥沙公报(偏小17%/偏小96%)"
+      }
+    },
+    "yichang": {
+      "2010": {
+        "W": 4048.0,
+        "Ws": 0.265,
+        "Q_mean": 12836.1,
+        "S_mean": 0.0655,
+        "source": "2010年CWRC泥沙公报"
+      },
+      "2018": {
+        "W": 4651.0,
+        "Ws": 0.13,
+        "Q_mean": 14748.2,
+        "S_mean": 0.028,
+        "source": "2018年长江泥沙公报(cjh.com.cn)"
+      },
+      "2020": {
+        "W": 4733.0,
+        "Ws": 0.468,
+        "Q_mean": 14967.2,
+        "S_mean": 0.0989,
+        "source": "2020年三峡工程公报/长江航道局报告"
+      },
+      "2021": {
+        "W": 4560.0,
+        "Ws": 0.111,
+        "Q_mean": 14459.7,
+        "S_mean": 0.0243,
+        "source": "2021年长江泥沙公报(偏大9%/1110万吨)"
+      },
+      "2022": {
+        "W": 3623.0,
+        "Ws": 0.0276,
+        "Q_mean": 11488.5,
+        "S_mean": 0.0076,
+        "source": "2022年中国河流泥沙公报/三峡工程公报(276万吨)"
+      },
+      "2023": {
+        "W": 3505.0,
+        "Ws": 0.0195,
+        "Q_mean": 11114.3,
+        "S_mean": 0.0056,
+        "source": "2023年三峡工程公报(195万吨)"
+      }
+    },
+    "shashi": {
+      "2022": {
+        "W": 3411.0,
+        "Ws": 0.0616,
+        "Q_mean": 10816.2,
+        "S_mean": 0.0181,
+        "source": "2022年三峡工程公报(616万吨)"
+      },
+      "2023": {
+        "W": 3330.0,
+        "Ws": 0.0523,
+        "Q_mean": 10559.4,
+        "S_mean": 0.0157,
+        "source": "2023年三峡工程公报(523万吨)"
+      }
+    },
+    "jianli": {
+      "2022": {
+        "W": 3368.0,
+        "Ws": 0.198,
+        "Q_mean": 10679.9,
+        "S_mean": 0.0588,
+        "source": "2022年三峡工程公报(1980万吨)"
+      },
+      "2023": {
+        "W": 3309.0,
+        "Ws": 0.13,
+        "Q_mean": 10492.8,
+        "S_mean": 0.0393,
+        "source": "2023年三峡工程公报(1300万吨)"
+      }
+    },
+    "chenglingji": {
+      "2022": {
+        "W": 5627.0,
+        "Ws": 0.428,
+        "Q_mean": 17843.1,
+        "S_mean": 0.0761,
+        "source": "2022年三峡工程公报(螺山4280万吨)"
+      },
+      "2023": {
+        "W": 4685.0,
+        "Ws": 0.262,
+        "Q_mean": 14856.0,
+        "S_mean": 0.0559,
+        "source": "2023年三峡工程公报(螺山2620万吨)"
+      }
+    },
+    "hankou": {
+      "2010": {
+        "W": 7472.0,
+        "Ws": 0.908,
+        "Q_mean": 23693.6,
+        "S_mean": 0.1215,
+        "source": "2010年CWRC泥沙公报"
+      },
+      "2018": {
+        "W": 6758.0,
+        "Ws": 0.94,
+        "Q_mean": 21429.5,
+        "S_mean": 0.1391,
+        "source": "2018年长江泥沙公报(cjh.com.cn)"
+      },
+      "2020": {
+        "W": 8970.0,
+        "Ws": 0.886,
+        "Q_mean": 28366.0,
+        "S_mean": 0.0988,
+        "source": "2020年长江泥沙公报/长江航道局报告"
+      },
+      "2021": {
+        "W": 7952.0,
+        "Ws": 0.86,
+        "Q_mean": 25215.6,
+        "S_mean": 0.1081,
+        "source": "2021年长江泥沙公报(hhu.edu.cn)"
+      },
+      "2022": {
+        "W": 6009.0,
+        "Ws": 0.363,
+        "Q_mean": 19054.4,
+        "S_mean": 0.0604,
+        "source": "2022年中国河流泥沙公报/三峡工程公报(3630万吨)"
+      },
+      "2023": {
+        "W": 5189.0,
+        "Ws": 0.34,
+        "Q_mean": 16454.2,
+        "S_mean": 0.0655,
+        "source": "2023年三峡工程公报(3400万吨)"
+      }
+    }
+  },
+  "summary_verification": {
+    "station_count": 12,
+    "closed_loop_total_points": 300,
+    "closed_loop_max_rel_err_pct": 2e-07,
+    "official_backtest_records": 50,
+    "official_backtest_r2": 0.9632,
+    "official_backtest_mape_pct": 13.33
+  },
+  "stations": [
+    {
+      "id": "zhimenda",
+      "name": "直门达",
+      "full_name": "青海直门达水文站",
+      "segment": "江源区（通天河出口）",
+      "province": "青海玉树",
+      "dist_to_estuary_km": 4515,
+      "basin_area_km2": 137704,
+      "mean_q_m3s": 425,
+      "q_min_ref": 55,
+      "q_max_ref": 3600,
+      "is_tidal": false,
+      "datum_name": "1985国家高程基准",
+      "wusong_offset_m": 0.0,
+      "flood_levels": {
+        "defense": 3541.8,
+        "warning": 3542.6,
+        "guarantee": 3543.8
+      },
+      "eco_min_q_m3s": 90,
+      "manning_n_default": 0.036,
+      "channel_geom": {
+        "z_ref": 3538.4,
+        "b0": 115,
+        "ms": 6.5,
+        "a_ref": 165
+      },
+      "sediment": {
+        "pre_1984": 0.11,
+        "soil_1985_2002": 0.11,
+        "tgd_2003_2012": 0.11,
+        "jinsha1_2013_2020": 0.115,
+        "jinsha2_2021_2025": 0.0593,
+        "pre_tgd_mean_100m_t": 0.11,
+        "post_tgd_2024_100m_t": 0.0593,
+        "beta": 1.65,
+        "reservoir_regulated": false
+      },
+      "anchors": [
+        {
+          "label": "冬季枯水",
+          "Q": 65,
+          "Z": 3538.55,
+          "dZ": 0.0
+        },
+        {
+          "label": "春末退冰",
+          "Q": 180,
+          "Z": 3539.15,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 425,
+          "Z": 3539.95,
+          "dZ": 0.0
+        },
+        {
+          "label": "常年汛期",
+          "Q": 1200,
+          "Z": 3541.35,
+          "dZ": 0.0
+        },
+        {
+          "label": "超警洪水",
+          "Q": 2200,
+          "Z": 3542.6,
+          "dZ": 0.0
+        },
+        {
+          "label": "历史大洪(2005级)",
+          "Q": 3200,
+          "Z": 3543.55,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "冬季封冻枯水",
+          "q": 65,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 425,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "历史大洪峰",
+          "q": 3200,
+          "year": 2005,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "长江源区通天河总控站，高海拔天然产流区，基本无大型水库拦沙调节。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            4.174387,
+            5.192957,
+            6.052089,
+            7.090077,
+            7.696213,
+            8.070906
+          ],
+          "ys": [
+            -0.00274,
+            -0.00166,
+            0.02384,
+            -0.02522,
+            -0.00058,
+            0.0031
+          ],
+          "ms": [
+            0.0,
+            0.002103,
+            0.0,
+            0.0,
+            0.015066,
+            0.0
+          ],
+          "qs": [
+            65,
+            180,
+            425,
+            1200,
+            2200,
+            3200
+          ],
+          "is_residual": true
+        },
+        "q_scale": 800.0,
+        "z_base": 3537.545,
+        "c1": 3.1812,
+        "c2": 0.4579,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9998,
+          "rmse": 0.0224,
+          "mae": 0.0191,
+          "mape_pct": 0.0
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9999,
+          "rmse": 0.018,
+          "mae": 0.0127,
+          "mape_pct": 0.0
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 12.42,
+            "z_base": 3537.435,
+            "c2": 0.4368,
+            "loocv_rmse_m": 0.0394
+          },
+          {
+            "round": 2,
+            "search_window_m": 1.035,
+            "z_base": 3537.5385,
+            "c2": 0.4566,
+            "loocv_rmse_m": 0.0181
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.1294,
+            "z_base": 3537.545,
+            "c2": 0.4579,
+            "loocv_rmse_m": 0.018
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 0.0203,
+        "emp_ratio_to_datong": 0.0203,
+        "n_sync_years": 2
+      },
+      "jensen_mean_delta_m": -0.077,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.1066,
+          "mae": 0.0706,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 2e-07,
+        "anchor_checks": [
+          {
+            "label": "冬季枯水",
+            "q_obs": 65,
+            "z_obs": 3538.55,
+            "z_fwd": 3538.55,
+            "z_err_m": 0.0001,
+            "q_inv": 65.0,
+            "q_inv_err_pct": -0.026
+          },
+          {
+            "label": "春末退冰",
+            "q_obs": 180,
+            "z_obs": 3539.15,
+            "z_fwd": 3539.15,
+            "z_err_m": 0.0001,
+            "q_inv": 180.0,
+            "q_inv_err_pct": -0.016
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 425,
+            "z_obs": 3539.95,
+            "z_fwd": 3539.95,
+            "z_err_m": 0.0001,
+            "q_inv": 425.0,
+            "q_inv_err_pct": -0.008
+          },
+          {
+            "label": "常年汛期",
+            "q_obs": 1200,
+            "z_obs": 3541.35,
+            "z_fwd": 3541.35,
+            "z_err_m": -0.0,
+            "q_inv": 1200.0,
+            "q_inv_err_pct": 0.0
+          },
+          {
+            "label": "超警洪水",
+            "q_obs": 2200,
+            "z_obs": 3542.6,
+            "z_fwd": 3542.6,
+            "z_err_m": -0.0001,
+            "q_inv": 2200.1,
+            "q_inv_err_pct": 0.005
+          },
+          {
+            "label": "历史大洪(2005级)",
+            "q_obs": 3200,
+            "z_obs": 3543.55,
+            "z_fwd": 3543.55,
+            "z_err_m": -0.0002,
+            "q_inv": 3200.2,
+            "q_inv_err_pct": 0.007
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiangjiaba",
+      "name": "向家坝/屏山",
+      "full_name": "金沙江向家坝（屏山）控制站",
+      "segment": "金沙江下游出口",
+      "province": "四川宜宾/云南水富",
+      "dist_to_estuary_km": 2870,
+      "basin_area_km2": 458592,
+      "mean_q_m3s": 4520,
+      "q_min_ref": 1200,
+      "q_max_ref": 29000,
+      "is_tidal": false,
+      "datum_name": "1985国家高程基准",
+      "wusong_offset_m": 0.0,
+      "flood_levels": {
+        "defense": 272.5,
+        "warning": 274.5,
+        "guarantee": 277.5
+      },
+      "eco_min_q_m3s": 1200,
+      "manning_n_default": 0.032,
+      "channel_geom": {
+        "z_ref": 265.0,
+        "b0": 260,
+        "ms": 8.0,
+        "a_ref": 1450
+      },
+      "sediment": {
+        "pre_1984": 2.48,
+        "soil_1985_2002": 2.79,
+        "tgd_2003_2012": 1.3,
+        "jinsha1_2013_2020": 0.15,
+        "jinsha2_2021_2025": 0.0058,
+        "pre_tgd_mean_100m_t": 2.47,
+        "post_tgd_2024_100m_t": 0.0058,
+        "beta": 1.95,
+        "reservoir_regulated": true
+      },
+      "anchors": [
+        {
+          "label": "枯水基流",
+          "Q": 1350,
+          "Z": 265.4,
+          "dZ": 0.0
+        },
+        {
+          "label": "平枯过渡",
+          "Q": 2600,
+          "Z": 266.85,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 4520,
+          "Z": 268.45,
+          "dZ": 0.0
+        },
+        {
+          "label": "汛期中洪",
+          "Q": 10500,
+          "Z": 271.7,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒工况",
+          "Q": 18500,
+          "Z": 274.55,
+          "dZ": 0.0
+        },
+        {
+          "label": "历史特大洪峰",
+          "Q": 28000,
+          "Z": 277.2,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "生态基流枯水",
+          "q": 1350,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 4520,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "金沙江大洪峰",
+          "q": 24000,
+          "year": 2020,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "控制金沙江 97% 面积；乌东德-白鹤滩-溪洛渡-向家坝梯级投运后输沙量较建库前减少超 98%。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            7.20786,
+            7.863267,
+            8.416267,
+            9.259131,
+            9.825526,
+            10.23996
+          ],
+          "ys": [
+            0.00034,
+            -0.00882,
+            0.0089,
+            0.0237,
+            -0.03414,
+            0.00853
+          ],
+          "ms": [
+            -0.038942,
+            0.0,
+            0.023154,
+            0.0,
+            0.0,
+            0.189597
+          ],
+          "qs": [
+            1350,
+            2600,
+            4520,
+            10500,
+            18500,
+            28000
+          ],
+          "is_residual": true
+        },
+        "q_scale": 7000.0,
+        "z_base": 260.7538,
+        "c1": 9.2244,
+        "c2": 0.4167,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9999,
+          "rmse": 0.0312,
+          "mae": 0.025,
+          "mape_pct": 0.01
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0255,
+          "mae": 0.02,
+          "mape_pct": 0.01
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 29.42,
+            "z_base": 260.907,
+            "c2": 0.4245,
+            "loocv_rmse_m": 0.035
+          },
+          {
+            "round": 2,
+            "search_window_m": 2.4517,
+            "z_base": 260.7844,
+            "c2": 0.4183,
+            "loocv_rmse_m": 0.0259
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3065,
+            "z_base": 260.7538,
+            "c2": 0.4167,
+            "loocv_rmse_m": 0.0255
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 0.1478,
+        "emp_ratio_to_datong": 0.1478,
+        "n_sync_years": 2
+      },
+      "jensen_mean_delta_m": -0.203,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 1.6699,
+          "mae": 1.075,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "枯水基流",
+            "q_obs": 1350,
+            "z_obs": 265.4,
+            "z_fwd": 265.4,
+            "z_err_m": 0.0003,
+            "q_inv": 1349.8,
+            "q_inv_err_pct": -0.016
+          },
+          {
+            "label": "平枯过渡",
+            "q_obs": 2600,
+            "z_obs": 266.85,
+            "z_fwd": 266.85,
+            "z_err_m": 0.0003,
+            "q_inv": 2599.7,
+            "q_inv_err_pct": -0.01
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 4520,
+            "z_obs": 268.45,
+            "z_fwd": 268.45,
+            "z_err_m": 0.0001,
+            "q_inv": 4519.8,
+            "q_inv_err_pct": -0.004
+          },
+          {
+            "label": "汛期中洪",
+            "q_obs": 10500,
+            "z_obs": 271.7,
+            "z_fwd": 271.7,
+            "z_err_m": -0.0002,
+            "q_inv": 10500.4,
+            "q_inv_err_pct": 0.004
+          },
+          {
+            "label": "警戒工况",
+            "q_obs": 18500,
+            "z_obs": 274.55,
+            "z_fwd": 274.549,
+            "z_err_m": -0.0005,
+            "q_inv": 18501.7,
+            "q_inv_err_pct": 0.009
+          },
+          {
+            "label": "历史特大洪峰",
+            "q_obs": 28000,
+            "z_obs": 277.2,
+            "z_fwd": 277.199,
+            "z_err_m": -0.0009,
+            "q_inv": 28003.7,
+            "q_inv_err_pct": 0.013
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuntan",
+      "name": "重庆寸滩",
+      "full_name": "重庆寸滩水文站",
+      "segment": "长江上游川渝干流",
+      "province": "重庆江北",
+      "dist_to_estuary_km": 2465,
+      "basin_area_km2": 866559,
+      "mean_q_m3s": 11300,
+      "q_min_ref": 2800,
+      "q_max_ref": 87500,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.63,
+      "flood_levels": {
+        "defense": 178.0,
+        "warning": 180.5,
+        "guarantee": 183.5
+      },
+      "eco_min_q_m3s": 3000,
+      "manning_n_default": 0.032,
+      "channel_geom": {
+        "z_ref": 160.0,
+        "b0": 480,
+        "ms": 9.5,
+        "a_ref": 4800
+      },
+      "sediment": {
+        "pre_1984": 3.46,
+        "soil_1985_2002": 3.02,
+        "tgd_2003_2012": 1.52,
+        "jinsha1_2013_2020": 0.4993,
+        "jinsha2_2021_2025": 0.2634,
+        "pre_tgd_mean_100m_t": 4.3,
+        "post_tgd_2024_100m_t": 0.2634,
+        "beta": 3.2,
+        "reservoir_regulated": true,
+        "baihetan_ramp_2021": true
+      },
+      "anchors": [
+        {
+          "label": "枯水低流",
+          "Q": 3200,
+          "Z": 161.2,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 11300,
+          "Z": 166.9,
+          "dZ": 0.0
+        },
+        {
+          "label": "常年汛期",
+          "Q": 26000,
+          "Z": 173.4,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 45000,
+          "Z": 180.5,
+          "dZ": 0.0
+        },
+        {
+          "label": "保证水位工况",
+          "Q": 54500,
+          "Z": 183.5,
+          "dZ": 0.0
+        },
+        {
+          "label": "1981实测特大洪峰",
+          "Q": 85700,
+          "Z": 191.41,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "枯水期基流",
+          "q": 3500,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 11300,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "1981实测特大洪峰",
+          "q": 85700,
+          "year": 1981,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "三峡入库前核心控制站，官方警戒 180.5 m / 保证 183.5 m；1981年实测最大流量 85,700 m³/s（水位 191.41 m），2020年受三峡高水位回水顶托达 191.62 m。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.070906,
+            9.332558,
+            10.165852,
+            10.714418,
+            10.905956,
+            11.358608
+          ],
+          "ys": [
+            0.01135,
+            0.02884,
+            -0.29316,
+            0.12766,
+            0.24532,
+            -0.08167
+          ],
+          "ms": [
+            0.041592,
+            0.0,
+            0.0,
+            0.670341,
+            0.0,
+            -1.661662
+          ],
+          "qs": [
+            3200,
+            11300,
+            26000,
+            45000,
+            54500,
+            85700
+          ],
+          "is_residual": true
+        },
+        "q_scale": 21425.0,
+        "z_base": 155.9528,
+        "c1": 15.849,
+        "c2": 0.5825,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9995,
+          "rmse": 0.2241,
+          "mae": 0.1843,
+          "mape_pct": 0.1
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9995,
+          "rmse": 0.2163,
+          "mae": 0.1764,
+          "mape_pct": 0.1
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 75.445,
+            "z_base": 156.0903,
+            "c2": 0.5894,
+            "loocv_rmse_m": 0.2251
+          },
+          {
+            "round": 2,
+            "search_window_m": 6.2871,
+            "z_base": 155.9332,
+            "c2": 0.5815,
+            "loocv_rmse_m": 0.2165
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.7859,
+            "z_base": 155.9528,
+            "c2": 0.5825,
+            "loocv_rmse_m": 0.2163
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 534.9,
+        "b_w": 0.323,
+        "emp_ratio_to_datong": 0.3869,
+        "n_sync_years": 5
+      },
+      "jensen_mean_delta_m": -0.34,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.2725,
+          "mae": 0.1777,
+          "mape_pct": 0.0
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "枯水低流",
+            "q_obs": 3200,
+            "z_obs": 161.2,
+            "z_fwd": 161.2,
+            "z_err_m": 0.0,
+            "q_inv": 3200.0,
+            "q_inv_err_pct": -0.001
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 11300,
+            "z_obs": 166.9,
+            "z_fwd": 166.9,
+            "z_err_m": 0.0,
+            "q_inv": 11299.9,
+            "q_inv_err_pct": -0.001
+          },
+          {
+            "label": "常年汛期",
+            "q_obs": 26000,
+            "z_obs": 173.4,
+            "z_fwd": 173.4,
+            "z_err_m": 0.0,
+            "q_inv": 26000.0,
+            "q_inv_err_pct": -0.0
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 45000,
+            "z_obs": 180.5,
+            "z_fwd": 180.5,
+            "z_err_m": -0.0,
+            "q_inv": 45000.1,
+            "q_inv_err_pct": 0.0
+          },
+          {
+            "label": "保证水位工况",
+            "q_obs": 54500,
+            "z_obs": 183.5,
+            "z_fwd": 183.5,
+            "z_err_m": -0.0001,
+            "q_inv": 54500.2,
+            "q_inv_err_pct": 0.0
+          },
+          {
+            "label": "1981实测特大洪峰",
+            "q_obs": 85700,
+            "z_obs": 191.41,
+            "z_fwd": 191.41,
+            "z_err_m": -0.0001,
+            "q_inv": 85700.6,
+            "q_inv_err_pct": 0.001
+          }
+        ]
+      }
+    },
+    {
+      "id": "yichang",
+      "name": "湖北宜昌",
+      "full_name": "湖北宜昌水文站（三峡出库总控）",
+      "segment": "上中游分界（三峡坝下44km）",
+      "province": "湖北宜昌",
+      "dist_to_estuary_km": 1810,
+      "basin_area_km2": 1005501,
+      "mean_q_m3s": 14300,
+      "q_min_ref": 3200,
+      "q_max_ref": 75000,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": {
+        "defense": 51.0,
+        "warning": 53.0,
+        "guarantee": 55.0
+      },
+      "eco_min_q_m3s": 5000,
+      "manning_n_default": 0.029,
+      "channel_geom": {
+        "z_ref": 38.5,
+        "b0": 720,
+        "ms": 14.0,
+        "a_ref": 6200
+      },
+      "sediment": {
+        "pre_1984": 4.25,
+        "soil_1985_2002": 3.4,
+        "tgd_2003_2012": 0.39,
+        "jinsha1_2013_2020": 0.2095,
+        "jinsha2_2021_2025": 0.0626,
+        "pre_tgd_mean_100m_t": 4.92,
+        "post_tgd_2024_100m_t": 0.0626,
+        "beta": 4.2,
+        "reservoir_regulated": true,
+        "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 1.2,
+      "anchors": [
+        {
+          "label": "枯水下泄",
+          "Q": 5500,
+          "Z": 40.3,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 14300,
+          "Z": 44.1,
+          "dZ": 0.0
+        },
+        {
+          "label": "常规汛期",
+          "Q": 32000,
+          "Z": 48.95,
+          "dZ": 0.0
+        },
+        {
+          "label": "2020三峡控泄",
+          "Q": 49400,
+          "Z": 52.45,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 53500,
+          "Z": 53.1,
+          "dZ": 0.0
+        },
+        {
+          "label": "1954/1998大洪",
+          "Q": 66800,
+          "Z": 55.45,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "枯水补水控泄",
+          "q": 6000,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 14300,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "2020三峡控泄",
+          "q": 49400,
+          "year": 2020,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "1954特大洪水",
+          "q": 66800,
+          "year": 1954,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "长江上游总闸口，控全流域 56% 面积；三峡蓄水后年输沙量从 5.01 亿吨锐减至 ~0.35 亿吨（减沙 93%），坝下枯水位明显下切。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.612503,
+            9.568015,
+            10.373491,
+            10.807706,
+            10.887437,
+            11.109458
+          ],
+          "ys": [
+            -0.00959,
+            0.02691,
+            0.01788,
+            -0.00875,
+            -0.09135,
+            0.06213
+          ],
+          "ms": [
+            0.065021,
+            0.0,
+            -0.020369,
+            -0.145517,
+            0.0,
+            1.96214
+          ],
+          "qs": [
+            5500,
+            14300,
+            32000,
+            49400,
+            53500,
+            66800
+          ],
+          "is_residual": true
+        },
+        "q_scale": 16700.0,
+        "z_base": 33.9602,
+        "c1": 10.9068,
+        "c2": 0.4871,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9998,
+          "rmse": 0.0769,
+          "mae": 0.0601,
+          "mape_pct": 0.12
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9998,
+          "rmse": 0.0674,
+          "mae": 0.0537,
+          "mape_pct": 0.11
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 37.795,
+            "z_base": 33.9208,
+            "c2": 0.4854,
+            "loocv_rmse_m": 0.0675
+          },
+          {
+            "round": 2,
+            "search_window_m": 3.1496,
+            "z_base": 33.9208,
+            "c2": 0.4854,
+            "loocv_rmse_m": 0.0675
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3937,
+            "z_base": 33.9602,
+            "c2": 0.4871,
+            "loocv_rmse_m": 0.0674
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 676.91,
+        "b_w": 0.3293,
+        "emp_ratio_to_datong": 0.4695,
+        "n_sync_years": 6
+      },
+      "jensen_mean_delta_m": -0.276,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 2.507,
+          "mae": 1.9287,
+          "mape_pct": 0.0
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "枯水下泄",
+            "q_obs": 5500,
+            "z_obs": 40.3,
+            "z_fwd": 40.3,
+            "z_err_m": 0.0002,
+            "q_inv": 5499.7,
+            "q_inv_err_pct": -0.005
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 14300,
+            "z_obs": 44.1,
+            "z_fwd": 44.1,
+            "z_err_m": 0.0,
+            "q_inv": 14299.9,
+            "q_inv_err_pct": -0.0
+          },
+          {
+            "label": "常规汛期",
+            "q_obs": 32000,
+            "z_obs": 48.95,
+            "z_fwd": 48.95,
+            "z_err_m": -0.0002,
+            "q_inv": 32001.0,
+            "q_inv_err_pct": 0.003
+          },
+          {
+            "label": "2020三峡控泄",
+            "q_obs": 49400,
+            "z_obs": 52.45,
+            "z_fwd": 52.45,
+            "z_err_m": -0.0005,
+            "q_inv": 49402.6,
+            "q_inv_err_pct": 0.005
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 53500,
+            "z_obs": 53.1,
+            "z_fwd": 53.099,
+            "z_err_m": -0.0005,
+            "q_inv": 53503.0,
+            "q_inv_err_pct": 0.006
+          },
+          {
+            "label": "1954/1998大洪",
+            "q_obs": 66800,
+            "z_obs": 55.45,
+            "z_fwd": 55.449,
+            "z_err_m": -0.0007,
+            "q_inv": 66804.5,
+            "q_inv_err_pct": 0.007
+          }
+        ]
+      }
+    },
+    {
+      "id": "shashi",
+      "name": "湖北沙市",
+      "full_name": "湖北沙市水文站（荆江控制站）",
+      "segment": "长江中游上荆江",
+      "province": "湖北荆州",
+      "dist_to_estuary_km": 1660,
+      "basin_area_km2": 1009800,
+      "mean_q_m3s": 12600,
+      "q_min_ref": 3200,
+      "q_max_ref": 56000,
+      "is_tidal": false,
+      "datum_name": "冻结吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": {
+        "defense": 41.5,
+        "warning": 43.0,
+        "guarantee": 45.0
+      },
+      "eco_min_q_m3s": 4500,
+      "manning_n_default": 0.026,
+      "channel_geom": {
+        "z_ref": 30.5,
+        "b0": 950,
+        "ms": 20.0,
+        "a_ref": 7400
+      },
+      "sediment": {
+        "pre_1984": 4.45,
+        "soil_1985_2002": 3.85,
+        "tgd_2003_2012": 0.56,
+        "jinsha1_2013_2020": 0.32,
+        "jinsha2_2021_2025": 0.0844,
+        "pre_tgd_mean_100m_t": 4.34,
+        "post_tgd_2024_100m_t": 0.0844,
+        "beta": 2.4,
+        "reservoir_regulated": true,
+        "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 1.65,
+      "anchors": [
+        {
+          "label": "枯水低流",
+          "Q": 5000,
+          "Z": 31.85,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 12600,
+          "Z": 36.15,
+          "dZ": 0.0
+        },
+        {
+          "label": "常规汛期",
+          "Q": 26000,
+          "Z": 40.35,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 38500,
+          "Z": 43.0,
+          "dZ": 0.0
+        },
+        {
+          "label": "保证水位工况",
+          "Q": 48500,
+          "Z": 45.0,
+          "dZ": 0.0
+        },
+        {
+          "label": "1998历史极值(45.22m)",
+          "Q": 50500,
+          "Z": 45.22,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "枯水低流",
+          "q": 5200,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 12600,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "1998历史极值",
+          "q": 50500,
+          "year": 1998,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "荆江大堤防洪咽喉，警戒 43.0 m / 保证 44.5 m / 1998 最高 45.22 m；受三峡清水下泄影响冲刷下切最显著。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.517193,
+            9.441452,
+            10.165852,
+            10.558414,
+            10.789319,
+            10.829729
+          ],
+          "ys": [
+            -0.0122,
+            0.05047,
+            -0.02311,
+            -0.11888,
+            0.10429,
+            0.00016
+          ],
+          "ms": [
+            0.162757,
+            0.0,
+            -0.149526,
+            0.0,
+            0.0,
+            -3.104676
+          ],
+          "qs": [
+            5000,
+            12600,
+            26000,
+            38500,
+            48500,
+            50500
+          ],
+          "is_residual": true
+        },
+        "q_scale": 12625.0,
+        "z_base": 18.9704,
+        "c1": 17.1396,
+        "c2": 0.3075,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9995,
+          "rmse": 0.1076,
+          "mae": 0.0963,
+          "mape_pct": 0.23
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9996,
+          "rmse": 0.0943,
+          "mae": 0.0741,
+          "mape_pct": 0.18
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 33.345,
+            "z_base": 18.9878,
+            "c2": 0.3078,
+            "loocv_rmse_m": 0.0943
+          },
+          {
+            "round": 2,
+            "search_window_m": 2.7788,
+            "z_base": 18.9878,
+            "c2": 0.3078,
+            "loocv_rmse_m": 0.0943
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3473,
+            "z_base": 18.9704,
+            "c2": 0.3075,
+            "loocv_rmse_m": 0.0943
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 0.4601,
+        "emp_ratio_to_datong": 0.4601,
+        "n_sync_years": 2
+      },
+      "jensen_mean_delta_m": -0.412,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 4.3416,
+          "mae": 3.1323,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "枯水低流",
+            "q_obs": 5000,
+            "z_obs": 31.85,
+            "z_fwd": 31.85,
+            "z_err_m": -0.0002,
+            "q_inv": 5000.3,
+            "q_inv_err_pct": 0.006
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 12600,
+            "z_obs": 36.15,
+            "z_fwd": 36.15,
+            "z_err_m": 0.0,
+            "q_inv": 12599.9,
+            "q_inv_err_pct": -0.001
+          },
+          {
+            "label": "常规汛期",
+            "q_obs": 26000,
+            "z_obs": 40.35,
+            "z_fwd": 40.35,
+            "z_err_m": 0.0004,
+            "q_inv": 25998.5,
+            "q_inv_err_pct": -0.006
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 38500,
+            "z_obs": 43.0,
+            "z_fwd": 43.001,
+            "z_err_m": 0.0006,
+            "q_inv": 38496.7,
+            "q_inv_err_pct": -0.009
+          },
+          {
+            "label": "保证水位工况",
+            "q_obs": 48500,
+            "z_obs": 45.0,
+            "z_fwd": 45.001,
+            "z_err_m": 0.0008,
+            "q_inv": 48495.0,
+            "q_inv_err_pct": -0.01
+          },
+          {
+            "label": "1998历史极值(45.22m)",
+            "q_obs": 50500,
+            "z_obs": 45.22,
+            "z_fwd": 45.221,
+            "z_err_m": 0.0009,
+            "q_inv": 50491.3,
+            "q_inv_err_pct": -0.017
+          }
+        ]
+      }
+    },
+    {
+      "id": "jianli",
+      "name": "湖北监利",
+      "full_name": "湖北监利水文站（下荆江）",
+      "segment": "长江中游下荆江",
+      "province": "湖北监利",
+      "dist_to_estuary_km": 1445,
+      "basin_area_km2": 1026000,
+      "mean_q_m3s": 11500,
+      "q_min_ref": 3200,
+      "q_max_ref": 48000,
+      "is_tidal": false,
+      "datum_name": "冻结吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": {
+        "defense": 33.5,
+        "warning": 35.5,
+        "guarantee": 37.23
+      },
+      "eco_min_q_m3s": 4200,
+      "manning_n_default": 0.025,
+      "channel_geom": {
+        "z_ref": 24.5,
+        "b0": 980,
+        "ms": 22.0,
+        "a_ref": 7100
+      },
+      "sediment": {
+        "pre_1984": 3.7,
+        "soil_1985_2002": 3.25,
+        "tgd_2003_2012": 0.72,
+        "jinsha1_2013_2020": 0.48,
+        "jinsha2_2021_2025": 0.1928,
+        "pre_tgd_mean_100m_t": 3.58,
+        "post_tgd_2024_100m_t": 0.1928,
+        "beta": 2.2,
+        "reservoir_regulated": true,
+        "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 1.1,
+      "anchors": [
+        {
+          "label": "枯水低流",
+          "Q": 4600,
+          "Z": 26.2,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 11500,
+          "Z": 29.85,
+          "dZ": 0.0
+        },
+        {
+          "label": "常规汛期",
+          "Q": 22000,
+          "Z": 33.4,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 31000,
+          "Z": 35.5,
+          "dZ": 0.0
+        },
+        {
+          "label": "保证水位工况",
+          "Q": 39500,
+          "Z": 37.23,
+          "dZ": 0.0
+        },
+        {
+          "label": "1998特大洪水",
+          "Q": 45500,
+          "Z": 38.3,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "四大家鱼产卵基流",
+          "q": 11500,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "警戒工况",
+          "q": 29000,
+          "year": 2020,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "1998历史极值",
+          "q": 45500,
+          "year": 1998,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "下荆江弯曲河段控制站及四大家鱼产卵监测关键断面，警戒 35.0 m / 保证 37.0 m / 1998 最高 38.39 m。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.433812,
+            9.350102,
+            9.998798,
+            10.341742,
+            10.584056,
+            10.725468
+          ],
+          "ys": [
+            0.00496,
+            -0.03241,
+            0.0611,
+            -0.02151,
+            -0.00527,
+            -0.00704
+          ],
+          "ms": [
+            -0.122337,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.037589
+          ],
+          "qs": [
+            4600,
+            11500,
+            22000,
+            31000,
+            39500,
+            45500
+          ],
+          "is_residual": true
+        },
+        "q_scale": 11375.0,
+        "z_base": 16.8097,
+        "c1": 13.0211,
+        "c2": 0.3617,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9998,
+          "rmse": 0.0563,
+          "mae": 0.0441,
+          "mape_pct": 0.14
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9999,
+          "rmse": 0.0377,
+          "mae": 0.0302,
+          "mape_pct": 0.09
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 30.17,
+            "z_base": 16.5662,
+            "c2": 0.3554,
+            "loocv_rmse_m": 0.0407
+          },
+          {
+            "round": 2,
+            "search_window_m": 2.5142,
+            "z_base": 16.8176,
+            "c2": 0.3619,
+            "loocv_rmse_m": 0.0377
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3143,
+            "z_base": 16.8097,
+            "c2": 0.3617,
+            "loocv_rmse_m": 0.0377
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 0.4472,
+        "emp_ratio_to_datong": 0.4472,
+        "n_sync_years": 2
+      },
+      "jensen_mean_delta_m": -0.294,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 4.5634,
+          "mae": 3.4696,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "枯水低流",
+            "q_obs": 4600,
+            "z_obs": 26.2,
+            "z_fwd": 26.2,
+            "z_err_m": -0.0004,
+            "q_inv": 4600.6,
+            "q_inv_err_pct": 0.014
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 11500,
+            "z_obs": 29.85,
+            "z_fwd": 29.85,
+            "z_err_m": -0.0,
+            "q_inv": 11500.1,
+            "q_inv_err_pct": 0.001
+          },
+          {
+            "label": "常规汛期",
+            "q_obs": 22000,
+            "z_obs": 33.4,
+            "z_fwd": 33.4,
+            "z_err_m": 0.0005,
+            "q_inv": 21998.2,
+            "q_inv_err_pct": -0.008
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 31000,
+            "z_obs": 35.5,
+            "z_fwd": 35.501,
+            "z_err_m": 0.0009,
+            "q_inv": 30996.1,
+            "q_inv_err_pct": -0.013
+          },
+          {
+            "label": "保证水位工况",
+            "q_obs": 39500,
+            "z_obs": 37.23,
+            "z_fwd": 37.231,
+            "z_err_m": 0.0012,
+            "q_inv": 39493.7,
+            "q_inv_err_pct": -0.016
+          },
+          {
+            "label": "1998特大洪水",
+            "q_obs": 45500,
+            "z_obs": 38.3,
+            "z_fwd": 38.301,
+            "z_err_m": 0.0014,
+            "q_inv": 45491.8,
+            "q_inv_err_pct": -0.018
+          }
+        ]
+      }
+    },
+    {
+      "id": "chenglingji",
+      "name": "螺山/城陵矶",
+      "full_name": "湖北螺山站（洞庭湖汇入干流总控）",
+      "segment": "洞庭湖出口汇入干流",
+      "province": "湖北洪湖/湖南岳阳",
+      "dist_to_estuary_km": 1350,
+      "basin_area_km2": 1294911,
+      "mean_q_m3s": 20200,
+      "q_min_ref": 4500,
+      "q_max_ref": 74000,
+      "is_tidal": false,
+      "datum_name": "冻结吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": {
+        "defense": 30.5,
+        "warning": 32.0,
+        "guarantee": 34.01
+      },
+      "eco_min_q_m3s": 6500,
+      "manning_n_default": 0.025,
+      "channel_geom": {
+        "z_ref": 19.5,
+        "b0": 1180,
+        "ms": 25.0,
+        "a_ref": 10800
+      },
+      "sediment": {
+        "pre_1984": 4.25,
+        "soil_1985_2002": 3.7,
+        "tgd_2003_2012": 0.92,
+        "jinsha1_2013_2020": 0.68,
+        "jinsha2_2021_2025": 0.5628,
+        "pre_tgd_mean_100m_t": 4.09,
+        "post_tgd_2024_100m_t": 0.5628,
+        "beta": 2.4,
+        "reservoir_regulated": true,
+        "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 0.6,
+      "anchors": [
+        {
+          "label": "枯水低流",
+          "Q": 6200,
+          "Z": 21.1,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 20200,
+          "Z": 26.5,
+          "dZ": 0.0
+        },
+        {
+          "label": "设防水位工况",
+          "Q": 37000,
+          "Z": 30.5,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 45000,
+          "Z": 32.0,
+          "dZ": 0.0
+        },
+        {
+          "label": "保证水位工况",
+          "Q": 58000,
+          "Z": 34.01,
+          "dZ": 0.0
+        },
+        {
+          "label": "1954/1998特大洪",
+          "Q": 68500,
+          "Z": 34.95,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "洞庭枯水期",
+          "q": 6500,
+          "year": 2022,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 20200,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "保证水位红线",
+          "q": 58500,
+          "year": 2020,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "洞庭湖水系汇入长江干流咽喉，决定分洪调度核心水位（警戒 32.50 m / 保证 34.40 m / 1998 最高 35.94 m）。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.732305,
+            9.913438,
+            10.518673,
+            10.714418,
+            10.968198,
+            11.134589
+          ],
+          "ys": [
+            0.02457,
+            -0.14381,
+            0.04433,
+            0.1397,
+            0.1884,
+            -0.24944
+          ],
+          "ms": [
+            -0.427673,
+            0.0,
+            0.394396,
+            0.280631,
+            0.0,
+            -3.749507
+          ],
+          "qs": [
+            6200,
+            20200,
+            37000,
+            45000,
+            58000,
+            68500
+          ],
+          "is_residual": true
+        },
+        "q_scale": 17125.0,
+        "z_base": 9.3701,
+        "c1": 16.359,
+        "c2": 0.3295,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9979,
+          "rmse": 0.2161,
+          "mae": 0.1648,
+          "mape_pct": 0.55
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9979,
+          "rmse": 0.2195,
+          "mae": 0.1952,
+          "mape_pct": 0.64
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 34.545,
+            "z_base": 9.505,
+            "c2": 0.3321,
+            "loocv_rmse_m": 0.2197
+          },
+          {
+            "round": 2,
+            "search_window_m": 2.8788,
+            "z_base": 9.3611,
+            "c2": 0.3293,
+            "loocv_rmse_m": 0.2195
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3598,
+            "z_base": 9.3701,
+            "c2": 0.3295,
+            "loocv_rmse_m": 0.2195
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 0.7119,
+        "emp_ratio_to_datong": 0.7119,
+        "n_sync_years": 2
+      },
+      "jensen_mean_delta_m": -0.355,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 8.7212,
+          "mae": 5.9859,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "枯水低流",
+            "q_obs": 6200,
+            "z_obs": 21.1,
+            "z_fwd": 21.1,
+            "z_err_m": -0.0004,
+            "q_inv": 6200.7,
+            "q_inv_err_pct": 0.012
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 20200,
+            "z_obs": 26.5,
+            "z_fwd": 26.5,
+            "z_err_m": 0.0001,
+            "q_inv": 20199.6,
+            "q_inv_err_pct": -0.002
+          },
+          {
+            "label": "设防水位工况",
+            "q_obs": 37000,
+            "z_obs": 30.5,
+            "z_fwd": 30.501,
+            "z_err_m": 0.0006,
+            "q_inv": 36996.9,
+            "q_inv_err_pct": -0.008
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 45000,
+            "z_obs": 32.0,
+            "z_fwd": 32.001,
+            "z_err_m": 0.0008,
+            "q_inv": 44995.2,
+            "q_inv_err_pct": -0.011
+          },
+          {
+            "label": "保证水位工况",
+            "q_obs": 58000,
+            "z_obs": 34.01,
+            "z_fwd": 34.011,
+            "z_err_m": 0.0011,
+            "q_inv": 57992.1,
+            "q_inv_err_pct": -0.014
+          },
+          {
+            "label": "1954/1998特大洪",
+            "q_obs": 68500,
+            "z_obs": 34.95,
+            "z_fwd": 34.951,
+            "z_err_m": 0.0013,
+            "q_inv": 68481.0,
+            "q_inv_err_pct": -0.028
+          }
+        ]
+      }
+    },
+    {
+      "id": "hankou",
+      "name": "武汉汉口",
+      "full_name": "武汉汉口水文站（武汉关）",
+      "segment": "长江中游核心控制段",
+      "province": "湖北武汉",
+      "dist_to_estuary_km": 1130,
+      "basin_area_km2": 1488036,
+      "mean_q_m3s": 23400,
+      "q_min_ref": 4500,
+      "q_max_ref": 78000,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": {
+        "defense": 25.0,
+        "warning": 27.3,
+        "guarantee": 29.73
+      },
+      "eco_min_q_m3s": 7500,
+      "manning_n_default": 0.025,
+      "channel_geom": {
+        "z_ref": 13.0,
+        "b0": 1220,
+        "ms": 26.0,
+        "a_ref": 12500
+      },
+      "sediment": {
+        "pre_1984": 3.48,
+        "soil_1985_2002": 2.74,
+        "tgd_2003_2012": 0.93,
+        "jinsha1_2013_2020": 0.8542,
+        "jinsha2_2021_2025": 0.4982,
+        "pre_tgd_mean_100m_t": 3.98,
+        "post_tgd_2024_100m_t": 0.4982,
+        "beta": 1.25,
+        "reservoir_regulated": true,
+        "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 0.5,
+      "anchors": [
+        {
+          "label": "2022极枯(8月31日)",
+          "Q": 6500,
+          "Z": 14.87,
+          "dZ": 0.0
+        },
+        {
+          "label": "枯水过渡",
+          "Q": 11500,
+          "Z": 17.3,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 23400,
+          "Z": 20.65,
+          "dZ": 0.0
+        },
+        {
+          "label": "设防水位工况",
+          "Q": 42000,
+          "Z": 25.0,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 55500,
+          "Z": 27.3,
+          "dZ": 0.0
+        },
+        {
+          "label": "2020汛期洪峰",
+          "Q": 65500,
+          "Z": 28.77,
+          "dZ": 0.0
+        },
+        {
+          "label": "1998未分洪大洪",
+          "Q": 71100,
+          "Z": 29.43,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "2022夏秋干旱",
+          "q": 9500,
+          "year": 2022,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 23400,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "2020汉口洪峰",
+          "q": 65500,
+          "year": 2020,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "1954武汉关极值",
+          "q": 76100,
+          "year": 1954,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "汉江汇入后长江中游核心控制站，设防 25.0 m / 警戒 27.30 m / 保证与1954最高 29.73 m（76,100 m³/s），2020年实测 28.77 m。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.779557,
+            9.350102,
+            10.060491,
+            10.645425,
+            10.924138,
+            11.089805,
+            11.171843
+          ],
+          "ys": [
+            -0.02483,
+            0.13091,
+            -0.23978,
+            0.08282,
+            0.08258,
+            0.05074,
+            -0.07295
+          ],
+          "ms": [
+            0.626983,
+            0.0,
+            0.0,
+            0.0,
+            -0.001846,
+            -0.373402,
+            -1.943509
+          ],
+          "qs": [
+            6500,
+            11500,
+            23400,
+            42000,
+            55500,
+            65500,
+            71100
+          ],
+          "is_residual": true
+        },
+        "q_scale": 17775.0,
+        "z_base": 6.5896,
+        "c1": 12.7259,
+        "c2": 0.4242,
+        "train_metrics": {
+          "n": 7,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 7,
+          "r2": 0.9986,
+          "rmse": 0.1968,
+          "mae": 0.1506,
+          "mape_pct": 0.76
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 7,
+          "r2": 0.9992,
+          "rmse": 0.1496,
+          "mae": 0.1302,
+          "mape_pct": 0.61
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 36.32,
+            "z_base": 6.3153,
+            "c2": 0.4158,
+            "loocv_rmse_m": 0.1509
+          },
+          {
+            "round": 2,
+            "search_window_m": 3.0267,
+            "z_base": 6.618,
+            "c2": 0.4251,
+            "loocv_rmse_m": 0.1496
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3783,
+            "z_base": 6.5896,
+            "c2": 0.4242,
+            "loocv_rmse_m": 0.1496
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 87.34,
+        "b_w": 0.7817,
+        "emp_ratio_to_datong": 0.7915,
+        "n_sync_years": 6
+      },
+      "jensen_mean_delta_m": -0.161,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 7,
+          "r2": 1.0,
+          "rmse": 1.3849,
+          "mae": 1.0477,
+          "mape_pct": 0.0
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "2022极枯(8月31日)",
+            "q_obs": 6500,
+            "z_obs": 14.87,
+            "z_fwd": 14.87,
+            "z_err_m": 0.0001,
+            "q_inv": 6499.8,
+            "q_inv_err_pct": -0.003
+          },
+          {
+            "label": "枯水过渡",
+            "q_obs": 11500,
+            "z_obs": 17.3,
+            "z_fwd": 17.3,
+            "z_err_m": 0.0001,
+            "q_inv": 11499.8,
+            "q_inv_err_pct": -0.001
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 23400,
+            "z_obs": 20.65,
+            "z_fwd": 20.65,
+            "z_err_m": -0.0,
+            "q_inv": 23400.1,
+            "q_inv_err_pct": 0.0
+          },
+          {
+            "label": "设防水位工况",
+            "q_obs": 42000,
+            "z_obs": 25.0,
+            "z_fwd": 25.0,
+            "z_err_m": -0.0001,
+            "q_inv": 42000.8,
+            "q_inv_err_pct": 0.002
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 55500,
+            "z_obs": 27.3,
+            "z_fwd": 27.3,
+            "z_err_m": -0.0002,
+            "q_inv": 55501.5,
+            "q_inv_err_pct": 0.003
+          },
+          {
+            "label": "2020汛期洪峰",
+            "q_obs": 65500,
+            "z_obs": 28.77,
+            "z_fwd": 28.77,
+            "z_err_m": -0.0003,
+            "q_inv": 65502.2,
+            "q_inv_err_pct": 0.003
+          },
+          {
+            "label": "1998未分洪大洪",
+            "q_obs": 71100,
+            "z_obs": 29.43,
+            "z_fwd": 29.43,
+            "z_err_m": -0.0003,
+            "q_inv": 71102.4,
+            "q_inv_err_pct": 0.003
+          }
+        ]
+      }
+    },
+    {
+      "id": "hukou",
+      "name": "九江/湖口",
+      "full_name": "九江—湖口站（鄱阳湖汇流总控）",
+      "segment": "中下游分界（鄱阳湖口）",
+      "province": "江西九江",
+      "dist_to_estuary_km": 855,
+      "basin_area_km2": 1650000,
+      "mean_q_m3s": 27800,
+      "q_min_ref": 4600,
+      "q_max_ref": 89000,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.85,
+      "flood_levels": {
+        "defense": 18.0,
+        "warning": 19.5,
+        "guarantee": 22.5
+      },
+      "eco_min_q_m3s": 9200,
+      "manning_n_default": 0.025,
+      "channel_geom": {
+        "z_ref": 7.5,
+        "b0": 1350,
+        "ms": 28.0,
+        "a_ref": 15200
+      },
+      "sediment": {
+        "pre_1984": 4.2,
+        "soil_1985_2002": 3.15,
+        "tgd_2003_2012": 1.18,
+        "jinsha1_2013_2020": 0.96,
+        "jinsha2_2021_2025": 0.72,
+        "pre_tgd_mean_100m_t": 4.4,
+        "post_tgd_2024_100m_t": 0.72,
+        "beta": 1.85,
+        "reservoir_regulated": true,
+        "baihetan_ramp_2021": true
+      },
+      "pre_tgd_incision_offset_m": 0.35,
+      "anchors": [
+        {
+          "label": "极端枯水",
+          "Q": 6000,
+          "Z": 8.95,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均",
+          "Q": 27800,
+          "Z": 14.35,
+          "dZ": 0.0
+        },
+        {
+          "label": "设防水位工况",
+          "Q": 47500,
+          "Z": 18.0,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 58000,
+          "Z": 19.5,
+          "dZ": 0.0
+        },
+        {
+          "label": "2020实测极值(22.49m)",
+          "Q": 82500,
+          "Z": 22.49,
+          "dZ": 0.0
+        },
+        {
+          "label": "1998历史极值",
+          "Q": 86000,
+          "Z": 22.79,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "2022鄱阳湖大旱",
+          "q": 8500,
+          "year": 2022,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 27800,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "1998极值洪峰",
+          "q": 84500,
+          "year": 1998,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "鄱阳湖水系（16.2万km²）汇入干流控制节点，警戒 19.50 m / 保证 21.50 m / 1998 最高 22.79 m。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.699515,
+            10.232791,
+            10.768485,
+            10.968198,
+            11.320554,
+            11.362103
+          ],
+          "ys": [
+            0.01434,
+            -0.16263,
+            0.14509,
+            0.12653,
+            -0.00198,
+            -0.11086
+          ],
+          "ms": [
+            -0.346269,
+            0.0,
+            0.0,
+            -0.14046,
+            -0.799158,
+            -2.858347
+          ],
+          "qs": [
+            6000,
+            27800,
+            47500,
+            58000,
+            82500,
+            86000
+          ],
+          "is_residual": true
+        },
+        "q_scale": 21500.0,
+        "z_base": 4.6809,
+        "c1": 8.5441,
+        "c2": 0.5463,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9991,
+          "rmse": 0.1449,
+          "mae": 0.1109,
+          "mape_pct": 0.75
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9991,
+          "rmse": 0.1477,
+          "mae": 0.1325,
+          "mape_pct": 0.83
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 34.52,
+            "z_base": 4.8427,
+            "c2": 0.5575,
+            "loocv_rmse_m": 0.1523
+          },
+          {
+            "round": 2,
+            "search_window_m": 2.8767,
+            "z_base": 4.6988,
+            "c2": 0.5475,
+            "loocv_rmse_m": 0.1478
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3596,
+            "z_base": 4.6809,
+            "c2": 0.5463,
+            "loocv_rmse_m": 0.1477
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 0.9686,
+        "emp_ratio_to_datong": 0.9686,
+        "n_sync_years": 0
+      },
+      "jensen_mean_delta_m": -0.169,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 6.6328,
+          "mae": 5.0234,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "极端枯水",
+            "q_obs": 6000,
+            "z_obs": 8.95,
+            "z_fwd": 8.95,
+            "z_err_m": -0.0002,
+            "q_inv": 6000.5,
+            "q_inv_err_pct": 0.008
+          },
+          {
+            "label": "多年平均",
+            "q_obs": 27800,
+            "z_obs": 14.35,
+            "z_fwd": 14.35,
+            "z_err_m": 0.0002,
+            "q_inv": 27799.2,
+            "q_inv_err_pct": -0.003
+          },
+          {
+            "label": "设防水位工况",
+            "q_obs": 47500,
+            "z_obs": 18.0,
+            "z_fwd": 18.0,
+            "z_err_m": 0.0005,
+            "q_inv": 47497.0,
+            "q_inv_err_pct": -0.006
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 58000,
+            "z_obs": 19.5,
+            "z_fwd": 19.501,
+            "z_err_m": 0.0006,
+            "q_inv": 57995.5,
+            "q_inv_err_pct": -0.008
+          },
+          {
+            "label": "2020实测极值(22.49m)",
+            "q_obs": 82500,
+            "z_obs": 22.49,
+            "z_fwd": 22.491,
+            "z_err_m": 0.001,
+            "q_inv": 82491.0,
+            "q_inv_err_pct": -0.011
+          },
+          {
+            "label": "1998历史极值",
+            "q_obs": 86000,
+            "z_obs": 22.79,
+            "z_fwd": 22.791,
+            "z_err_m": 0.001,
+            "q_inv": 85987.6,
+            "q_inv_err_pct": -0.014
+          }
+        ]
+      }
+    },
+    {
+      "id": "datong",
+      "name": "安徽大通",
+      "full_name": "安徽大通水文站（入海总控断面）",
+      "segment": "长江下游潮区界上界",
+      "province": "安徽池州/铜陵",
+      "dist_to_estuary_km": 624,
+      "basin_area_km2": 1705383,
+      "mean_q_m3s": 28700,
+      "q_min_ref": 4620,
+      "q_max_ref": 92600,
+      "is_tidal": false,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.86,
+      "flood_levels": {
+        "defense": 13.0,
+        "warning": 14.4,
+        "guarantee": 15.4
+      },
+      "eco_min_q_m3s": 10000,
+      "manning_n_default": 0.025,
+      "channel_geom": {
+        "z_ref": 3.5,
+        "b0": 1420,
+        "ms": 30.0,
+        "a_ref": 16500
+      },
+      "sediment": {
+        "pre_1984": 4.72,
+        "soil_1985_2002": 3.44,
+        "tgd_2003_2012": 1.45,
+        "jinsha1_2013_2020": 1.22,
+        "jinsha2_2021_2025": 0.75,
+        "pre_tgd_mean_100m_t": 4.27,
+        "post_tgd_2024_100m_t": 0.9,
+        "beta": 2.0053,
+        "reservoir_regulated": true,
+        "use_18yr_bulletin": true
+      },
+      "pre_tgd_incision_offset_m": 0.3,
+      "anchors": [
+        {
+          "label": "1979历史极枯",
+          "Q": 4620,
+          "Z": 4.25,
+          "dZ": 0.0
+        },
+        {
+          "label": "2022枯水低位(8月15日)",
+          "Q": 11500,
+          "Z": 6.84,
+          "dZ": 0.0
+        },
+        {
+          "label": "多年平均状态",
+          "Q": 28700,
+          "Z": 10.25,
+          "dZ": 0.0
+        },
+        {
+          "label": "设防水位工况",
+          "Q": 49500,
+          "Z": 13.0,
+          "dZ": 0.0
+        },
+        {
+          "label": "警戒水位工况",
+          "Q": 62000,
+          "Z": 14.4,
+          "dZ": 0.0
+        },
+        {
+          "label": "保证水位工况",
+          "Q": 72500,
+          "Z": 15.4,
+          "dZ": 0.0
+        },
+        {
+          "label": "2020实测洪峰(16.24m)",
+          "Q": 83400,
+          "Z": 16.24,
+          "dZ": 0.0
+        },
+        {
+          "label": "1954历史极值",
+          "Q": 92600,
+          "Z": 16.64,
+          "dZ": 0.0
+        }
+      ],
+      "presets": [
+        {
+          "name": "1979历史最小",
+          "q": 4620,
+          "year": 1979,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "2022夏秋枯水",
+          "q": 11500,
+          "year": 2022,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "2024公报均值",
+          "q": 28859,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "2020历史第二洪峰",
+          "q": 83600,
+          "year": 2020,
+          "tide": "mean",
+          "surge": 0
+        }
+      ],
+      "notes": "控制全流域 94% 汇水面积，入海径流与输沙“总阀门”；2007–2024 连续 18 年公报实测率定，生态/压咸红线 10,000 m³/s。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.43815,
+            9.350102,
+            10.264652,
+            10.809728,
+            11.03489,
+            11.191342,
+            11.331404,
+            11.436044
+          ],
+          "ys": [
+            0.00708,
+            0.01781,
+            -0.10484,
+            -0.04875,
+            0.08365,
+            0.14373,
+            0.09862,
+            -0.19082
+          ],
+          "ms": [
+            0.035294,
+            0.0,
+            0.0,
+            0.194016,
+            0.458796,
+            0.0,
+            -0.599837,
+            -3.811077
+          ],
+          "qs": [
+            4620,
+            11500,
+            28700,
+            49500,
+            62000,
+            72500,
+            83400,
+            92600
+          ],
+          "is_residual": true
+        },
+        "q_scale": 23150.0,
+        "z_base": -2.8216,
+        "c1": 12.2446,
+        "c2": 0.3413,
+        "train_metrics": {
+          "n": 8,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 8,
+          "r2": 0.9992,
+          "rmse": 0.1186,
+          "mae": 0.0838,
+          "mape_pct": 0.7
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 8,
+          "r2": 0.9991,
+          "rmse": 0.1316,
+          "mae": 0.1094,
+          "mape_pct": 0.82
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 30.895,
+            "z_base": -3.0388,
+            "c2": 0.335,
+            "loocv_rmse_m": 0.1325
+          },
+          {
+            "round": 2,
+            "search_window_m": 2.5746,
+            "z_base": -2.8457,
+            "c2": 0.3406,
+            "loocv_rmse_m": 0.1317
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.3218,
+            "z_base": -2.8216,
+            "c2": 0.3413,
+            "loocv_rmse_m": 0.1316
+          }
+        ]
+      },
+      "tide_model": null,
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 1.0,
+        "emp_ratio_to_datong": 1.0,
+        "n_sync_years": 23
+      },
+      "jensen_mean_delta_m": -0.266,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 8,
+          "r2": 1.0,
+          "rmse": 6.7136,
+          "mae": 4.264,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 0.0,
+        "anchor_checks": [
+          {
+            "label": "1979历史极枯",
+            "q_obs": 4620,
+            "z_obs": 4.25,
+            "z_fwd": 4.25,
+            "z_err_m": -0.0003,
+            "q_inv": 4620.5,
+            "q_inv_err_pct": 0.011
+          },
+          {
+            "label": "2022枯水低位(8月15日)",
+            "q_obs": 11500,
+            "z_obs": 6.84,
+            "z_fwd": 6.84,
+            "z_err_m": -0.0002,
+            "q_inv": 11500.6,
+            "q_inv_err_pct": 0.006
+          },
+          {
+            "label": "多年平均状态",
+            "q_obs": 28700,
+            "z_obs": 10.25,
+            "z_fwd": 10.25,
+            "z_err_m": 0.0,
+            "q_inv": 28699.9,
+            "q_inv_err_pct": -0.0
+          },
+          {
+            "label": "设防水位工况",
+            "q_obs": 49500,
+            "z_obs": 13.0,
+            "z_fwd": 13.0,
+            "z_err_m": 0.0002,
+            "q_inv": 49498.2,
+            "q_inv_err_pct": -0.004
+          },
+          {
+            "label": "警戒水位工况",
+            "q_obs": 62000,
+            "z_obs": 14.4,
+            "z_fwd": 14.4,
+            "z_err_m": 0.0003,
+            "q_inv": 61997.0,
+            "q_inv_err_pct": -0.005
+          },
+          {
+            "label": "保证水位工况",
+            "q_obs": 72500,
+            "z_obs": 15.4,
+            "z_fwd": 15.4,
+            "z_err_m": 0.0004,
+            "q_inv": 72495.4,
+            "q_inv_err_pct": -0.006
+          },
+          {
+            "label": "2020实测洪峰(16.24m)",
+            "q_obs": 83400,
+            "z_obs": 16.24,
+            "z_fwd": 16.24,
+            "z_err_m": 0.0005,
+            "q_inv": 83393.3,
+            "q_inv_err_pct": -0.008
+          },
+          {
+            "label": "1954历史极值",
+            "q_obs": 92600,
+            "z_obs": 16.64,
+            "z_fwd": 16.641,
+            "z_err_m": 0.0005,
+            "q_inv": 92583.2,
+            "q_inv_err_pct": -0.018
+          }
+        ]
+      }
+    },
+    {
+      "id": "nanjing",
+      "name": "南京下关",
+      "full_name": "南京下关潮位站（强感潮河段）",
+      "segment": "长江下游南京感潮段",
+      "province": "江苏南京",
+      "dist_to_estuary_km": 434,
+      "basin_area_km2": 1720000,
+      "mean_q_m3s": 28700,
+      "q_min_ref": 4620,
+      "q_max_ref": 92600,
+      "is_tidal": true,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.86,
+      "flood_levels": {
+        "defense": 8.5,
+        "warning": 8.7,
+        "guarantee": 10.22
+      },
+      "eco_min_q_m3s": 10000,
+      "manning_n_default": 0.025,
+      "channel_geom": {
+        "z_ref": 1.54,
+        "b0": 1320,
+        "ms": 31.0,
+        "a_ref": 18500
+      },
+      "sediment": {
+        "pre_1984": 4.72,
+        "soil_1985_2002": 3.44,
+        "tgd_2003_2012": 1.45,
+        "jinsha1_2013_2020": 1.22,
+        "jinsha2_2021_2025": 0.75,
+        "pre_tgd_mean_100m_t": 4.27,
+        "post_tgd_2024_100m_t": 0.9,
+        "beta": 2.0053,
+        "reservoir_regulated": true,
+        "use_18yr_bulletin": true
+      },
+      "pre_tgd_incision_offset_m": 0.22,
+      "downstream_prop_coef": 0.5,
+      "anchors": [
+        {
+          "label": "1979极枯基准",
+          "Q": 4620,
+          "Z": 2.15,
+          "dZ": 1.22
+        },
+        {
+          "label": "压咸临界(1月)",
+          "Q": 10000,
+          "Z": 3.05,
+          "dZ": 1.02
+        },
+        {
+          "label": "2022年8月枯水",
+          "Q": 16700,
+          "Z": 3.95,
+          "dZ": 0.8
+        },
+        {
+          "label": "多年平均态",
+          "Q": 28700,
+          "Z": 5.23,
+          "dZ": 0.51
+        },
+        {
+          "label": "7月汛期均值",
+          "Q": 49800,
+          "Z": 7.35,
+          "dZ": 0.28
+        },
+        {
+          "label": "警戒工况(8.70m)",
+          "Q": 62000,
+          "Z": 8.6,
+          "dZ": 0.2
+        },
+        {
+          "label": "2020特大洪(7月18/21日)",
+          "Q": 83400,
+          "Z": 10.16,
+          "dZ": 0.16
+        }
+      ],
+      "presets": [
+        {
+          "name": "1979历史极枯",
+          "q": 4620,
+          "year": 1979,
+          "tide": "spring",
+          "surge": 0
+        },
+        {
+          "name": "多年平均态",
+          "q": 28700,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "防汛警戒工况",
+          "q": 61500,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "2020特大洪水",
+          "q": 83600,
+          "year": 2020,
+          "tide": "spring",
+          "surge": 0.15
+        }
+      ],
+      "notes": "典型径潮耦合控制站，警戒 8.70 m / 保证 10.22 m（吴淞），多年平均高/低潮位 5.48 / 4.97 m，12.5 m 深水航道终点。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.43815,
+            9.21034,
+            9.723164,
+            10.264652,
+            10.81577,
+            11.03489,
+            11.331404
+          ],
+          "ys": [
+            -0.00499,
+            0.02167,
+            0.0169,
+            -0.08766,
+            -0.03677,
+            0.14056,
+            -0.04073
+          ],
+          "ms": [
+            0.060873,
+            0.0,
+            -0.017621,
+            0.0,
+            0.187161,
+            0.0,
+            -1.428352
+          ],
+          "qs": [
+            4620,
+            10000,
+            16700,
+            28700,
+            49800,
+            62000,
+            83400
+          ],
+          "is_residual": true
+        },
+        "q_scale": 20850.0,
+        "z_base": 0.9429,
+        "c1": 3.4949,
+        "c2": 0.7027,
+        "train_metrics": {
+          "n": 7,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 7,
+          "r2": 0.9986,
+          "rmse": 0.1041,
+          "mae": 0.0845,
+          "mape_pct": 1.25
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 7,
+          "r2": 0.999,
+          "rmse": 0.0888,
+          "mae": 0.0668,
+          "mape_pct": 1.07
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 19.945,
+            "z_base": 1.0728,
+            "c2": 0.7351,
+            "loocv_rmse_m": 0.1085
+          },
+          {
+            "round": 2,
+            "search_window_m": 1.6621,
+            "z_base": 0.9481,
+            "c2": 0.7039,
+            "loocv_rmse_m": 0.0888
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.2078,
+            "z_base": 0.9429,
+            "c2": 0.7027,
+            "loocv_rmse_m": 0.0888
+          }
+        ]
+      },
+      "tide_model": {
+        "k0": 0.119,
+        "k1": 1.3554,
+        "k2": 0.4308,
+        "train_metrics": {
+          "n": 7,
+          "r2": 0.9989,
+          "rmse": 0.0126,
+          "mae": 0.0103,
+          "mape_pct": 2.21
+        },
+        "loocv_metrics": {
+          "n": 7,
+          "r2": 0.998,
+          "rmse": 0.0173,
+          "mae": 0.0144,
+          "mape_pct": 3.27
+        }
+      },
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 1.0,
+        "emp_ratio_to_datong": 1.0,
+        "n_sync_years": 0
+      },
+      "jensen_mean_delta_m": -0.039,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 7,
+          "r2": 1.0,
+          "rmse": 0.871,
+          "mae": 0.5985,
+          "mape_pct": 0.0
+        },
+        "closed_loop_max_rel_err_pct": 1e-07,
+        "anchor_checks": [
+          {
+            "label": "1979极枯基准",
+            "q_obs": 4620,
+            "z_obs": 2.15,
+            "z_fwd": 2.15,
+            "z_err_m": 0.0,
+            "q_inv": 4619.9,
+            "q_inv_err_pct": -0.003
+          },
+          {
+            "label": "压咸临界(1月)",
+            "q_obs": 10000,
+            "z_obs": 3.05,
+            "z_fwd": 3.05,
+            "z_err_m": 0.0,
+            "q_inv": 9999.9,
+            "q_inv_err_pct": -0.001
+          },
+          {
+            "label": "2022年8月枯水",
+            "q_obs": 16700,
+            "z_obs": 3.95,
+            "z_fwd": 3.95,
+            "z_err_m": 0.0,
+            "q_inv": 16699.9,
+            "q_inv_err_pct": -0.001
+          },
+          {
+            "label": "多年平均态",
+            "q_obs": 28700,
+            "z_obs": 5.23,
+            "z_fwd": 5.23,
+            "z_err_m": -0.0,
+            "q_inv": 28700.2,
+            "q_inv_err_pct": 0.001
+          },
+          {
+            "label": "7月汛期均值",
+            "q_obs": 49800,
+            "z_obs": 7.35,
+            "z_fwd": 7.35,
+            "z_err_m": -0.0001,
+            "q_inv": 49800.7,
+            "q_inv_err_pct": 0.002
+          },
+          {
+            "label": "警戒工况(8.70m)",
+            "q_obs": 62000,
+            "z_obs": 8.6,
+            "z_fwd": 8.6,
+            "z_err_m": -0.0001,
+            "q_inv": 62001.1,
+            "q_inv_err_pct": 0.002
+          },
+          {
+            "label": "2020特大洪(7月18/21日)",
+            "q_obs": 83400,
+            "z_obs": 10.16,
+            "z_fwd": 10.16,
+            "z_err_m": -0.0001,
+            "q_inv": 83401.9,
+            "q_inv_err_pct": 0.002
+          }
+        ]
+      }
+    },
+    {
+      "id": "xuliujing",
+      "name": "江阴/徐六泾",
+      "full_name": "江阴—徐六泾河口控制断面",
+      "segment": "长江口分汊起点（强潮河口）",
+      "province": "江苏无锡/常熟",
+      "dist_to_estuary_km": 110,
+      "basin_area_km2": 1800000,
+      "mean_q_m3s": 29300,
+      "q_min_ref": 4800,
+      "q_max_ref": 93000,
+      "is_tidal": true,
+      "datum_name": "吴淞高程",
+      "wusong_offset_m": 1.9,
+      "flood_levels": {
+        "defense": 5.2,
+        "warning": 5.9,
+        "guarantee": 6.6
+      },
+      "eco_min_q_m3s": 10500,
+      "manning_n_default": 0.022,
+      "channel_geom": {
+        "z_ref": 1.0,
+        "b0": 4800,
+        "ms": 95.0,
+        "a_ref": 48000
+      },
+      "sediment": {
+        "pre_1984": 4.65,
+        "soil_1985_2002": 3.38,
+        "tgd_2003_2012": 1.42,
+        "jinsha1_2013_2020": 1.19,
+        "jinsha2_2021_2025": 0.73,
+        "pre_tgd_mean_100m_t": 4.2,
+        "post_tgd_2024_100m_t": 0.88,
+        "beta": 2.0053,
+        "reservoir_regulated": true,
+        "use_18yr_bulletin": true
+      },
+      "pre_tgd_incision_offset_m": 0.08,
+      "downstream_prop_coef": 0.85,
+      "anchors": [
+        {
+          "label": "极枯强潮",
+          "Q": 5000,
+          "Z": 2.15,
+          "dZ": 2.75
+        },
+        {
+          "label": "压咸临界",
+          "Q": 10500,
+          "Z": 2.38,
+          "dZ": 2.62
+        },
+        {
+          "label": "枯平过渡",
+          "Q": 18000,
+          "Z": 2.68,
+          "dZ": 2.48
+        },
+        {
+          "label": "多年平均态",
+          "Q": 29300,
+          "Z": 3.05,
+          "dZ": 2.3
+        },
+        {
+          "label": "常规汛期",
+          "Q": 50000,
+          "Z": 3.68,
+          "dZ": 2.05
+        },
+        {
+          "label": "2020洪潮叠加",
+          "Q": 83600,
+          "Z": 4.65,
+          "dZ": 1.75
+        }
+      ],
+      "presets": [
+        {
+          "name": "枯季强咸潮大潮",
+          "q": 9500,
+          "year": 2022,
+          "tide": "spring",
+          "surge": 0.3
+        },
+        {
+          "name": "多年平均态",
+          "q": 29300,
+          "year": 2024,
+          "tide": "mean",
+          "surge": 0
+        },
+        {
+          "name": "2020洪潮风暴潮",
+          "q": 83600,
+          "year": 2020,
+          "tide": "spring",
+          "surge": 0.65
+        }
+      ],
+      "notes": "长江口分汊起点，径潮流双向运动剧烈（徐六泾平均潮差 2.1–2.6 m，江阴警戒 5.90 m、2020最高 6.38 m），主导上海及苏南咸潮防御。",
+      "stage_model": {
+        "method": "powerlaw_plus_residual_pchip",
+        "pchip": {
+          "xs": [
+            8.517193,
+            9.259131,
+            9.798127,
+            10.285343,
+            10.819778,
+            11.333799
+          ],
+          "ys": [
+            -0.00126,
+            -0.00273,
+            0.01549,
+            -0.00134,
+            -0.01639,
+            0.00192
+          ],
+          "ms": [
+            -0.005933,
+            0.0,
+            0.0,
+            -0.031083,
+            0.0,
+            0.066916
+          ],
+          "qs": [
+            5000,
+            10500,
+            18000,
+            29300,
+            50000,
+            83600
+          ],
+          "is_residual": true
+        },
+        "q_scale": 20900.0,
+        "z_base": 1.8736,
+        "c1": 0.8936,
+        "c2": 0.8173,
+        "train_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 0.0,
+          "mae": 0.0,
+          "mape_pct": 0.0
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.9998,
+          "rmse": 0.0122,
+          "mae": 0.0104,
+          "mape_pct": 0.35
+        },
+        "powerlaw_loocv_metrics": {
+          "n": 6,
+          "r2": 0.9998,
+          "rmse": 0.0125,
+          "mae": 0.009,
+          "mape_pct": 0.29
+        },
+        "iteration_history": [
+          {
+            "round": 1,
+            "search_window_m": 6.17,
+            "z_base": 1.8643,
+            "c2": 0.8071,
+            "loocv_rmse_m": 0.0153
+          },
+          {
+            "round": 2,
+            "search_window_m": 0.4927,
+            "z_base": 1.8783,
+            "c2": 0.8225,
+            "loocv_rmse_m": 0.0132
+          },
+          {
+            "round": 3,
+            "search_window_m": 0.0616,
+            "z_base": 1.8736,
+            "c2": 0.8173,
+            "loocv_rmse_m": 0.0125
+          }
+        ]
+      },
+      "tide_model": {
+        "k0": 1.3119,
+        "k1": 1.5387,
+        "k2": 0.1497,
+        "train_metrics": {
+          "n": 6,
+          "r2": 0.9995,
+          "rmse": 0.0074,
+          "mae": 0.0068,
+          "mape_pct": 0.29
+        },
+        "loocv_metrics": {
+          "n": 6,
+          "r2": 0.999,
+          "rmse": 0.0109,
+          "mae": 0.0103,
+          "mape_pct": 0.45
+        }
+      },
+      "transfer_to_datong": {
+        "a_w": 0.0,
+        "b_w": 1.0209,
+        "emp_ratio_to_datong": 1.0209,
+        "n_sync_years": 0
+      },
+      "jensen_mean_delta_m": -0.018,
+      "verification": {
+        "inverse_q_metrics": {
+          "n": 6,
+          "r2": 1.0,
+          "rmse": 2.6556,
+          "mae": 1.836,
+          "mape_pct": 0.01
+        },
+        "closed_loop_max_rel_err_pct": 2e-07,
+        "anchor_checks": [
+          {
+            "label": "极枯强潮",
+            "q_obs": 5000,
+            "z_obs": 2.15,
+            "z_fwd": 2.15,
+            "z_err_m": -0.0,
+            "q_inv": 5000.8,
+            "q_inv_err_pct": 0.017
+          },
+          {
+            "label": "压咸临界",
+            "q_obs": 10500,
+            "z_obs": 2.38,
+            "z_fwd": 2.38,
+            "z_err_m": -0.0,
+            "q_inv": 10500.7,
+            "q_inv_err_pct": 0.007
+          },
+          {
+            "label": "枯平过渡",
+            "q_obs": 18000,
+            "z_obs": 2.68,
+            "z_fwd": 2.68,
+            "z_err_m": -0.0,
+            "q_inv": 18000.3,
+            "q_inv_err_pct": 0.001
+          },
+          {
+            "label": "多年平均态",
+            "q_obs": 29300,
+            "z_obs": 3.05,
+            "z_fwd": 3.05,
+            "z_err_m": 0.0,
+            "q_inv": 29299.2,
+            "q_inv_err_pct": -0.003
+          },
+          {
+            "label": "常规汛期",
+            "q_obs": 50000,
+            "z_obs": 3.68,
+            "z_fwd": 3.68,
+            "z_err_m": 0.0001,
+            "q_inv": 49997.3,
+            "q_inv_err_pct": -0.005
+          },
+          {
+            "label": "2020洪潮叠加",
+            "q_obs": 83600,
+            "z_obs": 4.65,
+            "z_fwd": 4.65,
+            "z_err_m": 0.0002,
+            "q_inv": 83594.2,
+            "q_inv_err_pct": -0.007
+          }
+        ]
+      }
+    }
+  ]
+}
